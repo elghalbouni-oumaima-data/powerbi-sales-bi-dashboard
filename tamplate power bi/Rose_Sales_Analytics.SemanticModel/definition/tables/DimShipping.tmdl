@@ -1,0 +1,31 @@
+table DimShipping
+	lineageTag: 3d6d313f-53ba-4208-ab79-046f7b689ba1
+
+	column ShippingKey
+		dataType: int64
+		lineageTag: 5ea2ff62-1bb9-4fc9-8fb3-519d958a276b
+		summarizeBy: sum
+		sourceColumn: ShippingKey
+
+	column ShipMode
+		dataType: string
+		lineageTag: 18342b59-b2ca-4fce-9be6-24bd09c97976
+		summarizeBy: none
+		sourceColumn: ShipMode
+
+	column Carrier
+		dataType: string
+		lineageTag: 908fedcf-2f24-4583-bb6b-01434268b72f
+		summarizeBy: none
+		sourceColumn: Carrier
+
+	partition DimShipping = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Admin\Downloads\rose powerBi\data\DimShipping.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"ShippingKey", Int64.Type}, {"ShipMode", type text}, {"Carrier", type text}}, "en-US")
+				in
+				    Typed
+

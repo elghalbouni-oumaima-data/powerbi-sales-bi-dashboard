@@ -1,0 +1,102 @@
+table DimDate
+	lineageTag: e002ae56-f988-4316-a83b-ec29ba6fe5a9
+
+	column DateKey
+		dataType: int64
+		lineageTag: 7373a540-306a-4d93-a73c-abfc1bfb0526
+		summarizeBy: none
+		sourceColumn: DateKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 56d34808-366b-4f97-a3f0-d1d90f44f53c
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: 8036e288-f6f3-4739-b151-5dcb6e12ca46
+			defaultHierarchy: LocalDateTable_a99a8e82-1313-411a-83aa-5f41c12b3156.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		lineageTag: 3d4398e2-4587-4f26-b4a3-3acb063906d3
+		summarizeBy: sum
+		sourceColumn: Year
+
+	column Quarter
+		dataType: string
+		lineageTag: 7c9d2bd2-8c82-4909-b1e9-c9a34266ff29
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column MonthNumber
+		dataType: int64
+		lineageTag: ba0f6b1d-391a-4e12-b0cb-6121b6c6ddc3
+		summarizeBy: sum
+		sourceColumn: MonthNumber
+
+	column Month
+		dataType: string
+		lineageTag: d48d54a4-cfa5-4773-ae3d-81f0ac53c5f9
+		summarizeBy: none
+		sourceColumn: Month
+
+	column MonthShort
+		dataType: string
+		lineageTag: 6940a672-ed21-4fd0-b3bf-d437b7876798
+		summarizeBy: none
+		sourceColumn: MonthShort
+
+	column YearMonth
+		dataType: string
+		lineageTag: 67a4c933-c96a-4b89-b1c3-e6de4f07885d
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	column Weekday
+		dataType: string
+		lineageTag: 9ad21bb5-0b60-4457-abea-8377115053a8
+		summarizeBy: none
+		sourceColumn: Weekday
+
+	column Day
+		dataType: int64
+		lineageTag: 3ffa1c91-96e9-45b0-b1ca-6e6dcc6e42ff
+		summarizeBy: sum
+		sourceColumn: Day
+
+	hierarchy Calendar
+		lineageTag: 3c2c7c95-8195-40de-a4eb-4a72d5f46554
+
+		level Year
+			lineageTag: e8077a78-650f-4cb2-8d9f-1365bc30a0b0
+			column: Year
+
+		level Quarter
+			lineageTag: 1ca9af5f-bffd-4b3a-9910-a5920bda4fca
+			column: Quarter
+
+		level Month
+			lineageTag: 96715985-4f40-4f23-be3e-5e445ce5ea63
+			column: Month
+
+		level Date
+			lineageTag: 347cbdec-47a9-43d2-abee-d625aa323027
+			column: Date
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Admin\Downloads\rose powerBi\data\DimDate.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"DateKey", Int64.Type}, {"Date", type date}, {"Year", Int64.Type}, {"Quarter", type text}, {"MonthNumber", Int64.Type}, {"Month", type text}, {"MonthShort", type text}, {"YearMonth", type text}, {"Weekday", type text}, {"Day", Int64.Type}}, "en-US")
+				in
+				    Typed
+

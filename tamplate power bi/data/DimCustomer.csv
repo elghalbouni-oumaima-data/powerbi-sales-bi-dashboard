@@ -1,0 +1,1201 @@
+﻿CustomerKey,CustomerID,CustomerName,Segment,GeographyKey,SignupDate
+1,C00001,Youssef Khalil 001,Consumer,11,2021-08-17
+2,C00002,Salma El Fassi 002,Consumer,7,2021-01-07
+3,C00003,Youssef Bennani 003,Corporate,5,2023-05-21
+4,C00004,Amine El Fassi 004,Consumer,3,2021-01-27
+5,C00005,Nour El Fassi 005,Small Business,2,2024-09-19
+6,C00006,Youssef El Fassi 006,Consumer,9,2021-08-26
+7,C00007,Amine Tazi 007,Small Business,3,2021-11-19
+8,C00008,Lina El Fassi 008,Consumer,8,2023-11-07
+9,C00009,Youssef Khalil 009,Consumer,1,2022-09-24
+10,C00010,Nour Khalil 010,Small Business,13,2021-04-04
+11,C00011,Nour Idrissi 011,Corporate,9,2022-02-23
+12,C00012,Omar Tazi 012,Small Business,10,2021-01-08
+13,C00013,Adam Tazi 013,Consumer,11,2020-10-27
+14,C00014,Amine Alaoui 014,Corporate,13,2024-05-15
+15,C00015,Adam Idrissi 015,Consumer,6,2020-08-30
+16,C00016,Omar El Fassi 016,Small Business,7,2020-12-31
+17,C00017,Amine El Fassi 017,Consumer,2,2020-12-16
+18,C00018,Sara Idrissi 018,Small Business,8,2022-12-09
+19,C00019,Lina El Fassi 019,Corporate,4,2021-04-24
+20,C00020,Lina Tazi 020,Consumer,2,2024-02-19
+21,C00021,Lina Idrissi 021,Small Business,4,2022-04-23
+22,C00022,Adam Khalil 022,Small Business,6,2021-04-26
+23,C00023,Youssef Bennani 023,Consumer,4,2023-09-18
+24,C00024,Youssef Idrissi 024,Corporate,10,2023-03-26
+25,C00025,Nour Alaoui 025,Corporate,10,2021-10-09
+26,C00026,Salma Alaoui 026,Corporate,8,2021-01-28
+27,C00027,Youssef Tazi 027,Consumer,4,2020-10-03
+28,C00028,Adam Bennani 028,Consumer,6,2020-03-14
+29,C00029,Salma Alaoui 029,Small Business,6,2020-10-10
+30,C00030,Adam Bennani 030,Corporate,9,2022-06-17
+31,C00031,Youssef Tazi 031,Consumer,13,2023-10-14
+32,C00032,Salma Khalil 032,Small Business,12,2020-02-23
+33,C00033,Lina Khalil 033,Small Business,4,2022-02-19
+34,C00034,Amine Bennani 034,Corporate,5,2024-09-17
+35,C00035,Sara Idrissi 035,Small Business,6,2022-03-29
+36,C00036,Sara Idrissi 036,Consumer,7,2020-09-14
+37,C00037,Sara Alaoui 037,Consumer,3,2022-01-12
+38,C00038,Sara Idrissi 038,Small Business,2,2023-07-10
+39,C00039,Adam El Fassi 039,Consumer,9,2023-06-22
+40,C00040,Omar Khalil 040,Corporate,3,2020-11-07
+41,C00041,Lina Khalil 041,Corporate,3,2024-11-12
+42,C00042,Salma Khalil 042,Small Business,11,2021-03-08
+43,C00043,Adam Tazi 043,Small Business,2,2021-10-20
+44,C00044,Adam Bennani 044,Consumer,9,2024-01-04
+45,C00045,Salma Bennani 045,Small Business,10,2024-01-26
+46,C00046,Amine Idrissi 046,Consumer,6,2020-10-27
+47,C00047,Adam Alaoui 047,Consumer,4,2020-05-06
+48,C00048,Salma Idrissi 048,Small Business,10,2022-05-10
+49,C00049,Amine Tazi 049,Small Business,9,2023-04-01
+50,C00050,Lina Idrissi 050,Small Business,8,2023-06-13
+51,C00051,Omar Alaoui 051,Consumer,13,2024-05-19
+52,C00052,Amine Khalil 052,Consumer,8,2023-04-30
+53,C00053,Youssef El Fassi 053,Corporate,4,2021-12-22
+54,C00054,Salma Idrissi 054,Small Business,12,2022-02-01
+55,C00055,Amine Alaoui 055,Small Business,8,2020-03-13
+56,C00056,Sara Bennani 056,Small Business,5,2022-03-05
+57,C00057,Amine El Fassi 057,Consumer,2,2020-09-08
+58,C00058,Amine Tazi 058,Consumer,7,2020-06-11
+59,C00059,Lina Tazi 059,Consumer,2,2023-10-11
+60,C00060,Salma Bennani 060,Small Business,7,2024-04-18
+61,C00061,Youssef Idrissi 061,Corporate,12,2024-06-17
+62,C00062,Omar Khalil 062,Corporate,5,2022-12-16
+63,C00063,Youssef Alaoui 063,Corporate,8,2023-02-24
+64,C00064,Salma Tazi 064,Consumer,6,2022-06-26
+65,C00065,Omar Tazi 065,Small Business,4,2024-04-01
+66,C00066,Sara El Fassi 066,Consumer,8,2022-06-26
+67,C00067,Amine Tazi 067,Corporate,6,2023-05-30
+68,C00068,Omar El Fassi 068,Consumer,13,2021-05-01
+69,C00069,Lina Bennani 069,Corporate,7,2022-07-04
+70,C00070,Youssef Tazi 070,Small Business,11,2022-03-01
+71,C00071,Amine Idrissi 071,Small Business,12,2023-10-27
+72,C00072,Adam Bennani 072,Small Business,3,2020-12-02
+73,C00073,Adam Alaoui 073,Consumer,2,2020-03-25
+74,C00074,Nour El Fassi 074,Consumer,2,2023-09-23
+75,C00075,Omar Bennani 075,Consumer,2,2020-07-27
+76,C00076,Nour Bennani 076,Corporate,10,2024-04-23
+77,C00077,Youssef Tazi 077,Small Business,1,2024-10-01
+78,C00078,Nour Idrissi 078,Corporate,3,2022-11-22
+79,C00079,Lina Idrissi 079,Small Business,12,2024-08-10
+80,C00080,Omar Idrissi 080,Consumer,10,2020-08-17
+81,C00081,Sara Tazi 081,Consumer,2,2023-06-28
+82,C00082,Lina Idrissi 082,Small Business,5,2023-05-24
+83,C00083,Youssef Khalil 083,Corporate,2,2020-07-22
+84,C00084,Amine Idrissi 084,Small Business,8,2024-01-30
+85,C00085,Amine El Fassi 085,Consumer,6,2024-09-30
+86,C00086,Adam Khalil 086,Small Business,7,2021-01-31
+87,C00087,Adam El Fassi 087,Consumer,7,2023-07-27
+88,C00088,Amine Bennani 088,Corporate,9,2020-12-15
+89,C00089,Amine El Fassi 089,Small Business,8,2020-12-04
+90,C00090,Youssef Bennani 090,Consumer,9,2020-09-15
+91,C00091,Lina Khalil 091,Corporate,2,2022-10-27
+92,C00092,Youssef Bennani 092,Corporate,1,2021-04-29
+93,C00093,Youssef Bennani 093,Corporate,1,2024-10-27
+94,C00094,Nour Alaoui 094,Consumer,3,2020-11-29
+95,C00095,Sara Idrissi 095,Small Business,5,2024-09-19
+96,C00096,Amine Bennani 096,Small Business,7,2022-08-17
+97,C00097,Lina Idrissi 097,Consumer,8,2023-03-17
+98,C00098,Amine Bennani 098,Small Business,8,2022-08-06
+99,C00099,Nour Idrissi 099,Small Business,2,2021-04-30
+100,C00100,Youssef Tazi 100,Small Business,5,2022-12-09
+101,C00101,Lina Tazi 101,Corporate,1,2020-11-06
+102,C00102,Adam Tazi 102,Small Business,6,2023-12-29
+103,C00103,Youssef Khalil 103,Consumer,7,2022-05-27
+104,C00104,Sara El Fassi 104,Small Business,3,2021-07-28
+105,C00105,Omar Idrissi 105,Corporate,6,2020-09-21
+106,C00106,Youssef El Fassi 106,Consumer,11,2024-11-23
+107,C00107,Lina Khalil 107,Corporate,6,2024-08-31
+108,C00108,Amine Khalil 108,Corporate,8,2022-07-16
+109,C00109,Nour Tazi 109,Consumer,5,2023-10-21
+110,C00110,Youssef Khalil 110,Consumer,4,2020-02-01
+111,C00111,Youssef El Fassi 111,Consumer,9,2024-11-18
+112,C00112,Omar Idrissi 112,Consumer,13,2020-05-15
+113,C00113,Nour Alaoui 113,Small Business,10,2024-09-21
+114,C00114,Youssef Alaoui 114,Corporate,8,2023-11-03
+115,C00115,Youssef El Fassi 115,Consumer,13,2024-07-01
+116,C00116,Lina Khalil 116,Consumer,6,2021-11-30
+117,C00117,Adam Idrissi 117,Corporate,3,2022-10-21
+118,C00118,Lina Khalil 118,Small Business,9,2021-10-08
+119,C00119,Nour Alaoui 119,Consumer,5,2023-09-29
+120,C00120,Salma Bennani 120,Small Business,1,2020-10-26
+121,C00121,Lina Idrissi 121,Small Business,3,2021-06-16
+122,C00122,Amine Idrissi 122,Corporate,11,2023-12-16
+123,C00123,Adam Alaoui 123,Corporate,10,2022-04-17
+124,C00124,Sara El Fassi 124,Small Business,13,2020-09-30
+125,C00125,Youssef Alaoui 125,Corporate,10,2021-10-18
+126,C00126,Amine Bennani 126,Small Business,6,2022-01-15
+127,C00127,Omar Idrissi 127,Consumer,12,2022-10-01
+128,C00128,Salma Tazi 128,Consumer,4,2022-01-28
+129,C00129,Youssef El Fassi 129,Corporate,1,2020-04-03
+130,C00130,Adam Khalil 130,Corporate,6,2024-10-10
+131,C00131,Youssef Khalil 131,Small Business,3,2021-05-11
+132,C00132,Lina Khalil 132,Small Business,1,2023-11-16
+133,C00133,Youssef Khalil 133,Small Business,1,2022-03-25
+134,C00134,Amine Idrissi 134,Small Business,7,2021-02-01
+135,C00135,Nour Idrissi 135,Consumer,8,2024-09-09
+136,C00136,Adam Bennani 136,Small Business,3,2023-03-31
+137,C00137,Lina Tazi 137,Corporate,4,2020-04-02
+138,C00138,Salma Bennani 138,Consumer,4,2021-05-18
+139,C00139,Omar El Fassi 139,Consumer,2,2024-05-03
+140,C00140,Adam Idrissi 140,Corporate,4,2021-09-17
+141,C00141,Salma Idrissi 141,Small Business,13,2023-06-06
+142,C00142,Sara Bennani 142,Consumer,13,2020-10-23
+143,C00143,Salma El Fassi 143,Small Business,9,2021-02-26
+144,C00144,Nour Alaoui 144,Small Business,11,2021-05-16
+145,C00145,Nour Idrissi 145,Corporate,9,2023-04-22
+146,C00146,Amine Bennani 146,Small Business,10,2022-05-04
+147,C00147,Youssef Tazi 147,Corporate,3,2023-11-21
+148,C00148,Amine Tazi 148,Small Business,5,2020-07-30
+149,C00149,Youssef El Fassi 149,Small Business,2,2020-01-01
+150,C00150,Salma Tazi 150,Consumer,8,2021-12-21
+151,C00151,Salma Tazi 151,Corporate,11,2021-10-06
+152,C00152,Nour Khalil 152,Small Business,10,2021-01-10
+153,C00153,Lina Khalil 153,Consumer,2,2024-03-08
+154,C00154,Amine Tazi 154,Corporate,10,2020-10-09
+155,C00155,Sara Alaoui 155,Small Business,4,2020-03-30
+156,C00156,Amine El Fassi 156,Small Business,4,2021-01-23
+157,C00157,Nour Khalil 157,Small Business,11,2021-06-25
+158,C00158,Adam Tazi 158,Consumer,4,2023-08-02
+159,C00159,Adam Alaoui 159,Corporate,3,2020-03-06
+160,C00160,Sara Idrissi 160,Small Business,2,2021-06-27
+161,C00161,Lina Khalil 161,Small Business,9,2020-02-28
+162,C00162,Omar Tazi 162,Corporate,4,2022-06-29
+163,C00163,Salma Khalil 163,Consumer,13,2023-06-01
+164,C00164,Salma El Fassi 164,Small Business,10,2020-01-08
+165,C00165,Amine El Fassi 165,Small Business,2,2020-11-19
+166,C00166,Nour El Fassi 166,Small Business,3,2020-02-08
+167,C00167,Salma Khalil 167,Corporate,9,2024-12-05
+168,C00168,Sara Bennani 168,Corporate,13,2024-11-14
+169,C00169,Adam Bennani 169,Consumer,13,2022-03-04
+170,C00170,Adam Tazi 170,Corporate,9,2020-07-09
+171,C00171,Nour Idrissi 171,Corporate,1,2021-09-25
+172,C00172,Salma Khalil 172,Consumer,3,2021-11-15
+173,C00173,Lina Alaoui 173,Small Business,13,2024-08-02
+174,C00174,Sara El Fassi 174,Small Business,13,2020-02-18
+175,C00175,Omar Khalil 175,Corporate,5,2023-06-26
+176,C00176,Youssef Khalil 176,Corporate,7,2021-09-05
+177,C00177,Youssef Idrissi 177,Small Business,2,2022-01-08
+178,C00178,Adam Idrissi 178,Corporate,5,2022-01-30
+179,C00179,Omar El Fassi 179,Consumer,10,2021-12-31
+180,C00180,Adam Idrissi 180,Corporate,3,2024-10-04
+181,C00181,Sara Tazi 181,Corporate,12,2023-03-30
+182,C00182,Sara El Fassi 182,Consumer,6,2021-05-06
+183,C00183,Omar Alaoui 183,Corporate,4,2020-02-18
+184,C00184,Amine Alaoui 184,Small Business,4,2024-07-03
+185,C00185,Youssef Tazi 185,Small Business,7,2021-04-07
+186,C00186,Amine Khalil 186,Corporate,11,2020-02-13
+187,C00187,Amine Alaoui 187,Corporate,12,2023-06-30
+188,C00188,Nour Alaoui 188,Corporate,13,2022-02-07
+189,C00189,Omar Tazi 189,Consumer,4,2023-02-21
+190,C00190,Salma Tazi 190,Consumer,9,2024-02-12
+191,C00191,Adam El Fassi 191,Small Business,3,2020-06-14
+192,C00192,Omar El Fassi 192,Consumer,11,2021-04-18
+193,C00193,Youssef Khalil 193,Consumer,4,2021-05-06
+194,C00194,Adam Khalil 194,Small Business,5,2024-12-28
+195,C00195,Omar Idrissi 195,Small Business,13,2020-05-27
+196,C00196,Youssef Bennani 196,Corporate,8,2023-10-04
+197,C00197,Omar Bennani 197,Corporate,3,2022-01-03
+198,C00198,Youssef Bennani 198,Small Business,13,2021-06-24
+199,C00199,Nour Bennani 199,Consumer,3,2023-01-24
+200,C00200,Omar Bennani 200,Small Business,11,2020-01-25
+201,C00201,Omar Idrissi 201,Corporate,4,2024-12-20
+202,C00202,Youssef Tazi 202,Small Business,13,2022-04-30
+203,C00203,Sara Tazi 203,Corporate,11,2020-08-18
+204,C00204,Sara Bennani 204,Consumer,13,2024-06-23
+205,C00205,Salma Idrissi 205,Small Business,2,2023-07-01
+206,C00206,Nour Bennani 206,Corporate,1,2020-04-12
+207,C00207,Amine Khalil 207,Corporate,4,2020-11-15
+208,C00208,Youssef Alaoui 208,Corporate,12,2023-02-04
+209,C00209,Salma Idrissi 209,Consumer,8,2022-09-16
+210,C00210,Adam Tazi 210,Small Business,5,2022-07-11
+211,C00211,Amine Alaoui 211,Small Business,9,2020-11-07
+212,C00212,Nour Khalil 212,Small Business,11,2024-04-23
+213,C00213,Amine Khalil 213,Corporate,6,2021-09-23
+214,C00214,Sara Khalil 214,Small Business,2,2021-10-23
+215,C00215,Omar El Fassi 215,Consumer,12,2023-06-10
+216,C00216,Youssef Alaoui 216,Corporate,7,2023-06-18
+217,C00217,Nour El Fassi 217,Small Business,8,2023-12-20
+218,C00218,Omar Tazi 218,Consumer,4,2023-06-19
+219,C00219,Omar Tazi 219,Small Business,4,2024-08-21
+220,C00220,Nour Khalil 220,Corporate,4,2023-12-20
+221,C00221,Youssef Alaoui 221,Small Business,5,2022-08-18
+222,C00222,Sara Khalil 222,Corporate,1,2022-12-18
+223,C00223,Lina Idrissi 223,Small Business,1,2024-04-13
+224,C00224,Amine Bennani 224,Consumer,3,2024-05-13
+225,C00225,Sara Khalil 225,Small Business,10,2023-11-30
+226,C00226,Amine Idrissi 226,Small Business,3,2021-02-05
+227,C00227,Lina Bennani 227,Corporate,3,2021-06-30
+228,C00228,Amine Tazi 228,Consumer,10,2023-09-07
+229,C00229,Lina El Fassi 229,Corporate,2,2022-10-11
+230,C00230,Omar Alaoui 230,Corporate,8,2024-12-10
+231,C00231,Amine El Fassi 231,Small Business,4,2022-04-10
+232,C00232,Adam Bennani 232,Small Business,2,2020-03-07
+233,C00233,Omar Bennani 233,Corporate,6,2021-01-02
+234,C00234,Nour Idrissi 234,Small Business,2,2023-11-02
+235,C00235,Sara Idrissi 235,Corporate,6,2021-02-04
+236,C00236,Omar Alaoui 236,Consumer,4,2023-11-04
+237,C00237,Nour Khalil 237,Consumer,7,2021-08-10
+238,C00238,Nour Alaoui 238,Consumer,13,2021-12-27
+239,C00239,Salma Tazi 239,Small Business,1,2023-08-13
+240,C00240,Sara El Fassi 240,Small Business,13,2022-09-30
+241,C00241,Youssef El Fassi 241,Consumer,3,2020-10-06
+242,C00242,Nour Bennani 242,Consumer,11,2022-09-12
+243,C00243,Nour El Fassi 243,Corporate,8,2021-03-29
+244,C00244,Youssef Alaoui 244,Small Business,9,2024-06-17
+245,C00245,Adam Khalil 245,Consumer,5,2022-04-25
+246,C00246,Youssef Alaoui 246,Corporate,6,2021-01-25
+247,C00247,Sara Alaoui 247,Small Business,1,2022-12-17
+248,C00248,Sara Tazi 248,Small Business,7,2023-09-21
+249,C00249,Adam Tazi 249,Consumer,1,2023-03-09
+250,C00250,Omar Tazi 250,Corporate,6,2024-10-23
+251,C00251,Nour Bennani 251,Small Business,7,2024-08-12
+252,C00252,Amine Idrissi 252,Small Business,1,2020-11-06
+253,C00253,Adam Khalil 253,Consumer,5,2022-02-19
+254,C00254,Lina Tazi 254,Small Business,3,2022-11-21
+255,C00255,Omar Alaoui 255,Corporate,2,2021-11-14
+256,C00256,Salma Bennani 256,Consumer,13,2024-02-14
+257,C00257,Sara Khalil 257,Consumer,8,2021-01-17
+258,C00258,Lina Bennani 258,Consumer,4,2020-06-30
+259,C00259,Nour Khalil 259,Small Business,9,2020-01-07
+260,C00260,Nour Idrissi 260,Corporate,2,2021-01-31
+261,C00261,Lina Idrissi 261,Consumer,1,2020-02-06
+262,C00262,Sara Alaoui 262,Corporate,1,2020-01-27
+263,C00263,Omar Bennani 263,Small Business,11,2020-02-20
+264,C00264,Youssef Khalil 264,Consumer,9,2020-08-10
+265,C00265,Amine Khalil 265,Consumer,12,2020-04-30
+266,C00266,Salma Khalil 266,Consumer,3,2021-03-15
+267,C00267,Nour Tazi 267,Small Business,1,2020-06-01
+268,C00268,Omar El Fassi 268,Consumer,7,2024-03-18
+269,C00269,Youssef El Fassi 269,Small Business,12,2021-03-31
+270,C00270,Adam Idrissi 270,Consumer,5,2024-11-04
+271,C00271,Youssef Khalil 271,Consumer,5,2022-08-18
+272,C00272,Adam Khalil 272,Consumer,4,2023-08-26
+273,C00273,Nour Tazi 273,Small Business,5,2023-05-24
+274,C00274,Salma Bennani 274,Consumer,1,2022-03-24
+275,C00275,Salma Bennani 275,Corporate,13,2021-10-01
+276,C00276,Amine El Fassi 276,Corporate,9,2021-09-17
+277,C00277,Sara Khalil 277,Small Business,4,2023-03-15
+278,C00278,Salma Bennani 278,Consumer,3,2022-04-14
+279,C00279,Sara Tazi 279,Corporate,13,2024-12-12
+280,C00280,Amine El Fassi 280,Corporate,5,2020-08-17
+281,C00281,Salma Bennani 281,Consumer,11,2023-11-06
+282,C00282,Youssef Tazi 282,Corporate,7,2021-09-16
+283,C00283,Omar El Fassi 283,Consumer,11,2020-09-27
+284,C00284,Omar El Fassi 284,Small Business,10,2024-07-24
+285,C00285,Adam Bennani 285,Consumer,3,2022-07-10
+286,C00286,Amine El Fassi 286,Corporate,2,2024-09-22
+287,C00287,Salma El Fassi 287,Corporate,2,2021-08-03
+288,C00288,Salma Tazi 288,Small Business,7,2022-09-14
+289,C00289,Adam Khalil 289,Small Business,4,2021-01-27
+290,C00290,Salma Idrissi 290,Consumer,1,2023-12-19
+291,C00291,Salma Khalil 291,Small Business,5,2023-01-16
+292,C00292,Salma Tazi 292,Small Business,5,2021-02-18
+293,C00293,Nour Bennani 293,Consumer,13,2023-01-09
+294,C00294,Nour Tazi 294,Consumer,4,2023-02-11
+295,C00295,Youssef Idrissi 295,Small Business,5,2021-12-14
+296,C00296,Lina El Fassi 296,Corporate,6,2021-11-04
+297,C00297,Amine Khalil 297,Corporate,3,2021-03-26
+298,C00298,Adam Khalil 298,Corporate,8,2022-06-05
+299,C00299,Lina Bennani 299,Corporate,9,2023-02-18
+300,C00300,Amine Alaoui 300,Small Business,4,2024-11-17
+301,C00301,Sara El Fassi 301,Small Business,4,2021-05-09
+302,C00302,Adam Bennani 302,Consumer,9,2021-02-06
+303,C00303,Nour El Fassi 303,Small Business,9,2023-03-25
+304,C00304,Adam Bennani 304,Corporate,13,2022-01-14
+305,C00305,Nour El Fassi 305,Consumer,5,2024-06-03
+306,C00306,Lina El Fassi 306,Small Business,11,2021-03-05
+307,C00307,Salma Alaoui 307,Consumer,2,2020-10-13
+308,C00308,Amine El Fassi 308,Corporate,13,2021-11-13
+309,C00309,Adam Alaoui 309,Consumer,8,2024-08-04
+310,C00310,Lina Khalil 310,Corporate,7,2022-12-13
+311,C00311,Adam Tazi 311,Consumer,2,2022-01-23
+312,C00312,Lina El Fassi 312,Consumer,1,2021-06-16
+313,C00313,Nour El Fassi 313,Consumer,11,2020-10-08
+314,C00314,Youssef Alaoui 314,Consumer,2,2022-12-03
+315,C00315,Nour Tazi 315,Consumer,7,2020-12-09
+316,C00316,Amine El Fassi 316,Small Business,5,2022-01-23
+317,C00317,Adam Alaoui 317,Corporate,9,2024-04-10
+318,C00318,Salma Tazi 318,Consumer,13,2021-03-04
+319,C00319,Lina Alaoui 319,Small Business,12,2023-07-31
+320,C00320,Sara Tazi 320,Corporate,12,2020-09-27
+321,C00321,Adam Bennani 321,Small Business,7,2023-03-01
+322,C00322,Adam Alaoui 322,Small Business,11,2020-05-22
+323,C00323,Amine Idrissi 323,Corporate,8,2022-08-20
+324,C00324,Sara Tazi 324,Small Business,7,2024-05-24
+325,C00325,Lina Tazi 325,Corporate,4,2023-08-04
+326,C00326,Omar El Fassi 326,Corporate,2,2022-05-16
+327,C00327,Sara Bennani 327,Small Business,7,2022-11-01
+328,C00328,Amine Bennani 328,Consumer,12,2020-02-29
+329,C00329,Salma Idrissi 329,Corporate,3,2020-12-28
+330,C00330,Salma Alaoui 330,Corporate,6,2020-09-12
+331,C00331,Nour El Fassi 331,Small Business,12,2022-11-07
+332,C00332,Youssef Idrissi 332,Corporate,4,2022-03-22
+333,C00333,Omar Bennani 333,Small Business,10,2022-04-25
+334,C00334,Omar Bennani 334,Corporate,1,2023-05-25
+335,C00335,Lina Bennani 335,Consumer,3,2024-12-30
+336,C00336,Youssef Alaoui 336,Small Business,3,2021-06-06
+337,C00337,Youssef Bennani 337,Consumer,1,2023-05-17
+338,C00338,Youssef Khalil 338,Corporate,9,2023-03-26
+339,C00339,Salma Idrissi 339,Corporate,12,2023-09-04
+340,C00340,Sara El Fassi 340,Corporate,10,2023-05-19
+341,C00341,Omar Khalil 341,Small Business,13,2021-12-20
+342,C00342,Adam Khalil 342,Corporate,8,2023-12-01
+343,C00343,Salma El Fassi 343,Consumer,7,2020-08-20
+344,C00344,Salma Idrissi 344,Small Business,8,2021-01-13
+345,C00345,Nour Tazi 345,Consumer,4,2020-08-09
+346,C00346,Sara Bennani 346,Consumer,6,2023-03-26
+347,C00347,Nour Bennani 347,Corporate,3,2020-03-06
+348,C00348,Adam Tazi 348,Small Business,4,2021-06-07
+349,C00349,Amine Khalil 349,Corporate,5,2020-11-27
+350,C00350,Salma Khalil 350,Corporate,2,2020-05-07
+351,C00351,Amine El Fassi 351,Consumer,6,2021-12-29
+352,C00352,Amine Tazi 352,Corporate,6,2022-12-11
+353,C00353,Salma El Fassi 353,Corporate,10,2024-03-20
+354,C00354,Lina Khalil 354,Corporate,1,2020-05-17
+355,C00355,Sara Idrissi 355,Small Business,10,2022-01-01
+356,C00356,Amine Alaoui 356,Consumer,12,2022-02-21
+357,C00357,Youssef El Fassi 357,Small Business,5,2022-11-29
+358,C00358,Omar Tazi 358,Small Business,13,2023-02-16
+359,C00359,Lina Bennani 359,Small Business,9,2021-10-05
+360,C00360,Lina Idrissi 360,Consumer,6,2024-02-18
+361,C00361,Salma Bennani 361,Consumer,4,2022-09-20
+362,C00362,Salma Bennani 362,Small Business,6,2020-06-10
+363,C00363,Amine Bennani 363,Consumer,7,2021-03-24
+364,C00364,Omar Idrissi 364,Consumer,11,2020-05-08
+365,C00365,Omar Bennani 365,Small Business,5,2024-09-26
+366,C00366,Lina Idrissi 366,Corporate,1,2023-12-02
+367,C00367,Nour Tazi 367,Corporate,10,2022-08-10
+368,C00368,Adam Khalil 368,Corporate,5,2021-07-17
+369,C00369,Nour El Fassi 369,Corporate,4,2022-11-18
+370,C00370,Amine Alaoui 370,Small Business,9,2021-04-11
+371,C00371,Salma El Fassi 371,Consumer,3,2023-12-08
+372,C00372,Lina Bennani 372,Small Business,12,2024-03-19
+373,C00373,Lina Idrissi 373,Small Business,11,2023-05-06
+374,C00374,Sara Idrissi 374,Corporate,1,2021-10-17
+375,C00375,Sara Bennani 375,Corporate,11,2022-07-07
+376,C00376,Lina Khalil 376,Consumer,6,2024-10-10
+377,C00377,Amine Alaoui 377,Corporate,4,2021-02-12
+378,C00378,Lina Khalil 378,Corporate,2,2023-08-14
+379,C00379,Youssef Tazi 379,Consumer,5,2020-06-30
+380,C00380,Salma Khalil 380,Corporate,13,2020-02-09
+381,C00381,Omar Khalil 381,Consumer,13,2020-05-14
+382,C00382,Adam Bennani 382,Small Business,2,2021-01-11
+383,C00383,Sara Bennani 383,Small Business,11,2020-10-09
+384,C00384,Nour Bennani 384,Small Business,8,2023-03-05
+385,C00385,Youssef Bennani 385,Consumer,2,2021-07-09
+386,C00386,Salma El Fassi 386,Corporate,5,2020-12-03
+387,C00387,Omar El Fassi 387,Small Business,4,2024-02-06
+388,C00388,Adam Bennani 388,Small Business,8,2022-01-16
+389,C00389,Sara Idrissi 389,Corporate,8,2021-07-03
+390,C00390,Amine Alaoui 390,Consumer,12,2022-07-05
+391,C00391,Youssef Alaoui 391,Corporate,10,2023-10-14
+392,C00392,Youssef Alaoui 392,Consumer,3,2021-11-02
+393,C00393,Salma Idrissi 393,Consumer,9,2021-02-04
+394,C00394,Youssef Idrissi 394,Corporate,4,2021-10-11
+395,C00395,Amine El Fassi 395,Corporate,13,2022-01-08
+396,C00396,Omar Tazi 396,Corporate,8,2020-01-21
+397,C00397,Lina Khalil 397,Corporate,3,2022-07-07
+398,C00398,Salma Tazi 398,Small Business,13,2023-09-22
+399,C00399,Nour Tazi 399,Corporate,12,2024-06-07
+400,C00400,Omar Idrissi 400,Consumer,9,2023-09-12
+401,C00401,Amine El Fassi 401,Small Business,9,2023-06-17
+402,C00402,Salma Bennani 402,Consumer,12,2022-12-21
+403,C00403,Salma Khalil 403,Corporate,7,2023-09-20
+404,C00404,Amine Khalil 404,Small Business,10,2022-12-10
+405,C00405,Sara El Fassi 405,Corporate,6,2021-04-13
+406,C00406,Youssef Bennani 406,Consumer,9,2021-09-18
+407,C00407,Sara Idrissi 407,Consumer,11,2021-05-15
+408,C00408,Sara Idrissi 408,Consumer,4,2020-10-26
+409,C00409,Omar Alaoui 409,Corporate,13,2022-03-12
+410,C00410,Lina Alaoui 410,Corporate,3,2021-05-22
+411,C00411,Sara Alaoui 411,Small Business,10,2024-07-29
+412,C00412,Youssef Tazi 412,Consumer,12,2022-03-25
+413,C00413,Nour Tazi 413,Small Business,8,2022-03-13
+414,C00414,Nour Alaoui 414,Corporate,13,2020-11-01
+415,C00415,Amine Tazi 415,Consumer,7,2024-12-27
+416,C00416,Omar Idrissi 416,Corporate,3,2020-01-14
+417,C00417,Youssef Tazi 417,Consumer,13,2023-07-16
+418,C00418,Nour Alaoui 418,Small Business,8,2022-02-23
+419,C00419,Adam Bennani 419,Small Business,6,2024-02-29
+420,C00420,Sara Tazi 420,Small Business,2,2023-11-28
+421,C00421,Amine Khalil 421,Corporate,7,2022-02-14
+422,C00422,Sara El Fassi 422,Corporate,11,2024-01-03
+423,C00423,Adam Bennani 423,Corporate,8,2024-07-31
+424,C00424,Adam Idrissi 424,Consumer,8,2020-11-01
+425,C00425,Sara Bennani 425,Consumer,7,2023-05-08
+426,C00426,Salma Khalil 426,Small Business,10,2021-06-01
+427,C00427,Lina Idrissi 427,Small Business,10,2024-09-04
+428,C00428,Amine Idrissi 428,Corporate,10,2024-08-31
+429,C00429,Amine Bennani 429,Corporate,4,2022-07-18
+430,C00430,Lina Tazi 430,Consumer,5,2024-06-01
+431,C00431,Sara Bennani 431,Consumer,13,2020-07-09
+432,C00432,Nour Khalil 432,Small Business,13,2024-01-23
+433,C00433,Youssef Idrissi 433,Small Business,8,2024-12-12
+434,C00434,Lina El Fassi 434,Corporate,10,2021-09-25
+435,C00435,Amine Alaoui 435,Small Business,3,2023-02-16
+436,C00436,Adam Khalil 436,Small Business,11,2020-03-10
+437,C00437,Adam Bennani 437,Corporate,1,2020-05-25
+438,C00438,Amine Idrissi 438,Corporate,5,2023-07-31
+439,C00439,Omar Khalil 439,Small Business,5,2022-03-18
+440,C00440,Lina El Fassi 440,Consumer,13,2023-07-15
+441,C00441,Omar Alaoui 441,Corporate,2,2022-12-04
+442,C00442,Adam El Fassi 442,Consumer,2,2022-10-17
+443,C00443,Lina El Fassi 443,Corporate,3,2021-11-04
+444,C00444,Lina Bennani 444,Small Business,8,2020-03-28
+445,C00445,Nour Bennani 445,Corporate,3,2023-06-27
+446,C00446,Nour Tazi 446,Small Business,6,2021-10-14
+447,C00447,Adam Alaoui 447,Corporate,3,2024-03-05
+448,C00448,Sara Idrissi 448,Small Business,1,2023-12-17
+449,C00449,Youssef Alaoui 449,Small Business,8,2022-02-17
+450,C00450,Lina El Fassi 450,Consumer,13,2023-05-14
+451,C00451,Lina Idrissi 451,Consumer,9,2021-09-23
+452,C00452,Sara Tazi 452,Corporate,2,2022-02-12
+453,C00453,Nour Tazi 453,Consumer,13,2023-05-29
+454,C00454,Nour Idrissi 454,Corporate,5,2023-12-06
+455,C00455,Amine Khalil 455,Small Business,1,2022-01-20
+456,C00456,Amine Idrissi 456,Consumer,12,2021-02-23
+457,C00457,Omar Bennani 457,Consumer,2,2020-11-28
+458,C00458,Youssef Bennani 458,Consumer,10,2024-12-12
+459,C00459,Adam Alaoui 459,Corporate,3,2023-10-13
+460,C00460,Omar Idrissi 460,Small Business,3,2020-11-06
+461,C00461,Lina Tazi 461,Consumer,4,2023-08-17
+462,C00462,Salma El Fassi 462,Small Business,8,2020-07-02
+463,C00463,Omar El Fassi 463,Consumer,9,2024-12-25
+464,C00464,Youssef El Fassi 464,Consumer,1,2023-09-28
+465,C00465,Omar Idrissi 465,Corporate,10,2021-11-30
+466,C00466,Adam Tazi 466,Small Business,1,2021-12-21
+467,C00467,Sara Bennani 467,Corporate,2,2020-01-27
+468,C00468,Youssef El Fassi 468,Small Business,13,2021-01-17
+469,C00469,Youssef Khalil 469,Small Business,7,2020-04-05
+470,C00470,Youssef Bennani 470,Small Business,13,2024-08-22
+471,C00471,Omar Alaoui 471,Corporate,3,2022-08-01
+472,C00472,Nour Tazi 472,Corporate,10,2020-07-22
+473,C00473,Nour Bennani 473,Corporate,13,2020-11-25
+474,C00474,Salma Khalil 474,Corporate,12,2024-07-26
+475,C00475,Nour Tazi 475,Consumer,8,2023-02-16
+476,C00476,Amine Idrissi 476,Consumer,1,2023-04-23
+477,C00477,Omar Khalil 477,Consumer,12,2024-10-26
+478,C00478,Adam Bennani 478,Small Business,1,2022-01-04
+479,C00479,Omar Tazi 479,Corporate,11,2022-06-10
+480,C00480,Adam Khalil 480,Small Business,11,2021-04-12
+481,C00481,Omar Idrissi 481,Consumer,3,2024-01-03
+482,C00482,Adam Alaoui 482,Consumer,4,2023-04-04
+483,C00483,Youssef Tazi 483,Small Business,3,2022-01-04
+484,C00484,Amine Khalil 484,Small Business,1,2022-02-01
+485,C00485,Sara El Fassi 485,Consumer,9,2020-05-08
+486,C00486,Adam El Fassi 486,Small Business,13,2020-05-02
+487,C00487,Nour El Fassi 487,Small Business,3,2023-12-27
+488,C00488,Nour El Fassi 488,Corporate,1,2024-07-12
+489,C00489,Omar Khalil 489,Corporate,7,2020-12-13
+490,C00490,Lina Tazi 490,Small Business,7,2022-11-02
+491,C00491,Salma Bennani 491,Small Business,4,2020-12-19
+492,C00492,Salma Idrissi 492,Corporate,1,2023-04-20
+493,C00493,Adam Tazi 493,Small Business,11,2022-11-30
+494,C00494,Omar Alaoui 494,Corporate,11,2023-03-27
+495,C00495,Lina Khalil 495,Corporate,3,2021-07-20
+496,C00496,Sara El Fassi 496,Small Business,5,2023-06-01
+497,C00497,Youssef Alaoui 497,Corporate,4,2022-06-21
+498,C00498,Lina Idrissi 498,Corporate,4,2023-08-19
+499,C00499,Sara Idrissi 499,Consumer,1,2023-02-19
+500,C00500,Salma Alaoui 500,Corporate,13,2020-07-26
+501,C00501,Amine El Fassi 501,Consumer,12,2022-06-02
+502,C00502,Omar Bennani 502,Small Business,12,2021-01-19
+503,C00503,Lina Bennani 503,Consumer,12,2022-09-22
+504,C00504,Youssef Khalil 504,Corporate,9,2024-01-29
+505,C00505,Nour Khalil 505,Small Business,6,2024-02-17
+506,C00506,Nour Bennani 506,Small Business,13,2022-05-12
+507,C00507,Amine Bennani 507,Small Business,11,2021-03-18
+508,C00508,Amine Alaoui 508,Small Business,6,2024-03-28
+509,C00509,Omar El Fassi 509,Corporate,7,2020-09-10
+510,C00510,Sara Alaoui 510,Small Business,9,2024-10-10
+511,C00511,Amine Idrissi 511,Small Business,6,2022-09-15
+512,C00512,Sara Khalil 512,Corporate,2,2020-12-20
+513,C00513,Omar Khalil 513,Small Business,2,2020-06-26
+514,C00514,Lina Alaoui 514,Consumer,11,2024-12-24
+515,C00515,Adam Alaoui 515,Corporate,10,2023-11-16
+516,C00516,Omar Khalil 516,Corporate,12,2020-06-22
+517,C00517,Omar Bennani 517,Small Business,3,2023-09-06
+518,C00518,Adam El Fassi 518,Corporate,6,2020-04-26
+519,C00519,Lina Khalil 519,Corporate,8,2024-10-12
+520,C00520,Youssef Khalil 520,Small Business,4,2024-03-05
+521,C00521,Lina Idrissi 521,Small Business,7,2020-09-08
+522,C00522,Salma Khalil 522,Corporate,12,2021-03-08
+523,C00523,Lina Khalil 523,Small Business,10,2024-07-01
+524,C00524,Sara Alaoui 524,Small Business,13,2024-02-24
+525,C00525,Youssef Khalil 525,Small Business,9,2024-11-28
+526,C00526,Nour Bennani 526,Small Business,12,2021-04-22
+527,C00527,Youssef El Fassi 527,Small Business,4,2023-05-08
+528,C00528,Sara Alaoui 528,Small Business,7,2024-08-13
+529,C00529,Adam Bennani 529,Small Business,4,2023-10-24
+530,C00530,Nour El Fassi 530,Consumer,10,2021-08-20
+531,C00531,Lina Tazi 531,Small Business,3,2023-09-08
+532,C00532,Lina Bennani 532,Consumer,2,2021-04-05
+533,C00533,Amine Tazi 533,Small Business,3,2020-12-21
+534,C00534,Salma Khalil 534,Small Business,12,2020-01-17
+535,C00535,Sara El Fassi 535,Corporate,11,2021-03-15
+536,C00536,Sara Idrissi 536,Small Business,1,2021-01-13
+537,C00537,Youssef Idrissi 537,Corporate,10,2022-09-08
+538,C00538,Omar Idrissi 538,Consumer,10,2021-09-12
+539,C00539,Sara Khalil 539,Consumer,10,2021-04-03
+540,C00540,Sara Khalil 540,Corporate,9,2024-03-28
+541,C00541,Adam Alaoui 541,Consumer,6,2021-03-21
+542,C00542,Salma El Fassi 542,Corporate,2,2021-12-24
+543,C00543,Sara Bennani 543,Consumer,5,2023-06-04
+544,C00544,Sara El Fassi 544,Corporate,6,2022-01-26
+545,C00545,Adam Khalil 545,Corporate,11,2023-12-04
+546,C00546,Sara Khalil 546,Corporate,3,2024-10-24
+547,C00547,Youssef Alaoui 547,Corporate,8,2023-11-13
+548,C00548,Salma El Fassi 548,Corporate,11,2020-12-16
+549,C00549,Salma Khalil 549,Corporate,7,2020-08-07
+550,C00550,Amine Tazi 550,Small Business,6,2023-05-27
+551,C00551,Salma El Fassi 551,Corporate,13,2020-08-14
+552,C00552,Sara Bennani 552,Corporate,13,2022-12-12
+553,C00553,Lina El Fassi 553,Consumer,10,2023-05-02
+554,C00554,Amine Bennani 554,Consumer,7,2020-04-01
+555,C00555,Adam Idrissi 555,Corporate,9,2022-07-16
+556,C00556,Adam Khalil 556,Corporate,2,2024-06-27
+557,C00557,Sara Bennani 557,Consumer,12,2020-06-21
+558,C00558,Salma Alaoui 558,Small Business,10,2023-07-26
+559,C00559,Nour Alaoui 559,Consumer,2,2021-04-05
+560,C00560,Sara Bennani 560,Corporate,7,2023-07-26
+561,C00561,Salma El Fassi 561,Small Business,2,2023-10-16
+562,C00562,Salma Tazi 562,Small Business,2,2024-12-13
+563,C00563,Lina Tazi 563,Consumer,2,2024-01-07
+564,C00564,Omar El Fassi 564,Corporate,2,2021-04-26
+565,C00565,Salma El Fassi 565,Corporate,2,2020-08-31
+566,C00566,Nour Alaoui 566,Consumer,11,2021-06-29
+567,C00567,Amine Bennani 567,Small Business,8,2021-08-06
+568,C00568,Lina Khalil 568,Small Business,5,2021-03-20
+569,C00569,Salma Khalil 569,Consumer,1,2023-08-24
+570,C00570,Amine Alaoui 570,Consumer,2,2020-09-23
+571,C00571,Adam Tazi 571,Consumer,13,2020-11-20
+572,C00572,Salma El Fassi 572,Small Business,11,2022-04-16
+573,C00573,Sara Alaoui 573,Small Business,5,2022-11-08
+574,C00574,Omar Bennani 574,Small Business,12,2024-01-24
+575,C00575,Amine El Fassi 575,Small Business,12,2020-02-23
+576,C00576,Sara Tazi 576,Consumer,5,2021-12-23
+577,C00577,Adam Bennani 577,Small Business,11,2023-07-20
+578,C00578,Sara Idrissi 578,Small Business,4,2023-08-28
+579,C00579,Lina Alaoui 579,Corporate,6,2020-10-07
+580,C00580,Amine Bennani 580,Corporate,6,2021-01-30
+581,C00581,Adam Idrissi 581,Small Business,8,2024-04-11
+582,C00582,Sara Khalil 582,Small Business,2,2024-01-25
+583,C00583,Amine El Fassi 583,Corporate,9,2023-11-13
+584,C00584,Adam El Fassi 584,Corporate,3,2024-08-08
+585,C00585,Youssef Alaoui 585,Small Business,4,2023-09-11
+586,C00586,Amine El Fassi 586,Small Business,4,2021-03-21
+587,C00587,Lina Tazi 587,Corporate,3,2022-06-11
+588,C00588,Salma Alaoui 588,Consumer,4,2022-04-17
+589,C00589,Sara Idrissi 589,Small Business,4,2020-03-16
+590,C00590,Youssef Bennani 590,Small Business,2,2024-12-30
+591,C00591,Omar El Fassi 591,Consumer,10,2022-08-04
+592,C00592,Sara Idrissi 592,Corporate,9,2021-10-23
+593,C00593,Nour Tazi 593,Small Business,11,2022-01-02
+594,C00594,Nour Bennani 594,Corporate,6,2024-07-18
+595,C00595,Adam Bennani 595,Small Business,4,2024-01-08
+596,C00596,Amine Idrissi 596,Consumer,11,2020-04-09
+597,C00597,Lina Idrissi 597,Consumer,8,2020-08-13
+598,C00598,Amine El Fassi 598,Consumer,8,2022-11-24
+599,C00599,Nour Bennani 599,Consumer,6,2021-01-03
+600,C00600,Youssef Bennani 600,Corporate,7,2020-01-18
+601,C00601,Youssef Bennani 601,Small Business,4,2021-03-25
+602,C00602,Nour Bennani 602,Small Business,6,2020-11-26
+603,C00603,Salma Khalil 603,Corporate,2,2024-04-12
+604,C00604,Omar Tazi 604,Small Business,11,2020-06-12
+605,C00605,Amine El Fassi 605,Corporate,7,2022-11-20
+606,C00606,Youssef Khalil 606,Corporate,12,2022-02-10
+607,C00607,Youssef Idrissi 607,Small Business,9,2023-07-30
+608,C00608,Sara Idrissi 608,Consumer,4,2021-11-12
+609,C00609,Sara Idrissi 609,Corporate,10,2022-05-03
+610,C00610,Youssef El Fassi 610,Consumer,1,2023-11-14
+611,C00611,Lina El Fassi 611,Small Business,7,2021-11-11
+612,C00612,Youssef Idrissi 612,Small Business,9,2022-06-09
+613,C00613,Nour Tazi 613,Small Business,13,2024-03-27
+614,C00614,Nour Idrissi 614,Consumer,9,2022-06-16
+615,C00615,Omar Tazi 615,Small Business,2,2023-12-26
+616,C00616,Omar El Fassi 616,Consumer,3,2023-02-15
+617,C00617,Salma El Fassi 617,Consumer,2,2020-08-27
+618,C00618,Omar Idrissi 618,Small Business,13,2023-11-21
+619,C00619,Salma Khalil 619,Consumer,6,2023-11-11
+620,C00620,Salma Idrissi 620,Corporate,3,2021-01-19
+621,C00621,Salma Tazi 621,Small Business,5,2024-05-03
+622,C00622,Youssef Bennani 622,Small Business,11,2024-05-03
+623,C00623,Omar Idrissi 623,Consumer,10,2020-11-07
+624,C00624,Omar Alaoui 624,Small Business,12,2021-10-18
+625,C00625,Lina Alaoui 625,Corporate,11,2023-11-05
+626,C00626,Salma Idrissi 626,Consumer,6,2022-08-31
+627,C00627,Youssef Idrissi 627,Corporate,3,2022-10-20
+628,C00628,Omar Alaoui 628,Consumer,10,2020-02-20
+629,C00629,Amine Bennani 629,Corporate,10,2021-12-25
+630,C00630,Omar Khalil 630,Corporate,11,2020-01-23
+631,C00631,Sara Tazi 631,Corporate,1,2024-06-15
+632,C00632,Salma Idrissi 632,Small Business,9,2021-12-31
+633,C00633,Lina Alaoui 633,Corporate,1,2021-08-26
+634,C00634,Lina Idrissi 634,Corporate,9,2023-10-13
+635,C00635,Lina Bennani 635,Consumer,2,2020-09-15
+636,C00636,Omar El Fassi 636,Consumer,10,2021-12-27
+637,C00637,Youssef El Fassi 637,Corporate,13,2022-11-18
+638,C00638,Omar Bennani 638,Small Business,12,2020-05-16
+639,C00639,Omar Bennani 639,Consumer,9,2020-03-13
+640,C00640,Nour Tazi 640,Small Business,2,2021-08-16
+641,C00641,Sara Tazi 641,Small Business,4,2024-10-02
+642,C00642,Omar Khalil 642,Consumer,4,2022-03-16
+643,C00643,Omar Bennani 643,Small Business,7,2020-05-25
+644,C00644,Amine Alaoui 644,Small Business,10,2023-09-25
+645,C00645,Omar Bennani 645,Corporate,4,2021-05-31
+646,C00646,Youssef Bennani 646,Corporate,3,2024-12-30
+647,C00647,Amine Bennani 647,Consumer,13,2023-02-17
+648,C00648,Salma Tazi 648,Corporate,4,2022-12-11
+649,C00649,Omar Tazi 649,Small Business,1,2020-01-29
+650,C00650,Salma Bennani 650,Small Business,2,2020-04-22
+651,C00651,Lina Bennani 651,Consumer,5,2024-02-27
+652,C00652,Lina Khalil 652,Small Business,7,2023-12-12
+653,C00653,Nour Bennani 653,Corporate,13,2023-12-11
+654,C00654,Youssef El Fassi 654,Corporate,10,2020-05-01
+655,C00655,Youssef Khalil 655,Small Business,2,2022-11-03
+656,C00656,Adam Khalil 656,Corporate,8,2020-07-02
+657,C00657,Amine Idrissi 657,Consumer,13,2022-04-08
+658,C00658,Salma Alaoui 658,Corporate,5,2024-03-18
+659,C00659,Nour El Fassi 659,Corporate,5,2023-01-13
+660,C00660,Lina El Fassi 660,Corporate,4,2023-02-05
+661,C00661,Nour Tazi 661,Consumer,9,2021-03-01
+662,C00662,Sara Idrissi 662,Corporate,12,2022-01-29
+663,C00663,Salma Khalil 663,Small Business,4,2024-05-16
+664,C00664,Sara Bennani 664,Consumer,11,2024-03-02
+665,C00665,Amine Idrissi 665,Corporate,8,2021-03-12
+666,C00666,Omar Tazi 666,Small Business,11,2023-03-10
+667,C00667,Salma Idrissi 667,Corporate,7,2023-12-02
+668,C00668,Sara Bennani 668,Corporate,10,2020-08-25
+669,C00669,Adam Idrissi 669,Corporate,3,2020-07-18
+670,C00670,Sara Alaoui 670,Small Business,5,2023-10-09
+671,C00671,Amine El Fassi 671,Corporate,1,2020-05-21
+672,C00672,Salma Khalil 672,Consumer,12,2024-06-29
+673,C00673,Omar Tazi 673,Small Business,7,2022-08-27
+674,C00674,Sara El Fassi 674,Small Business,11,2024-04-21
+675,C00675,Amine Bennani 675,Corporate,7,2022-12-29
+676,C00676,Amine El Fassi 676,Consumer,6,2021-05-16
+677,C00677,Lina Alaoui 677,Small Business,5,2024-12-12
+678,C00678,Salma El Fassi 678,Small Business,6,2021-05-06
+679,C00679,Sara El Fassi 679,Corporate,10,2021-12-14
+680,C00680,Nour Alaoui 680,Consumer,5,2023-07-16
+681,C00681,Adam Alaoui 681,Small Business,8,2023-02-17
+682,C00682,Nour Alaoui 682,Small Business,2,2022-12-26
+683,C00683,Youssef Khalil 683,Small Business,10,2024-07-19
+684,C00684,Lina Idrissi 684,Small Business,2,2024-08-18
+685,C00685,Nour Alaoui 685,Small Business,1,2023-11-22
+686,C00686,Sara Tazi 686,Small Business,9,2020-07-17
+687,C00687,Adam Idrissi 687,Consumer,4,2023-04-30
+688,C00688,Nour Bennani 688,Small Business,9,2021-02-18
+689,C00689,Amine Alaoui 689,Consumer,7,2024-09-20
+690,C00690,Omar Alaoui 690,Small Business,7,2022-11-26
+691,C00691,Lina Tazi 691,Corporate,4,2022-01-11
+692,C00692,Salma Bennani 692,Small Business,4,2023-04-04
+693,C00693,Lina Bennani 693,Consumer,5,2022-01-27
+694,C00694,Adam Bennani 694,Corporate,12,2022-01-14
+695,C00695,Amine Tazi 695,Corporate,6,2024-01-08
+696,C00696,Amine Tazi 696,Corporate,12,2021-10-29
+697,C00697,Omar El Fassi 697,Consumer,7,2023-11-02
+698,C00698,Lina El Fassi 698,Consumer,10,2020-04-24
+699,C00699,Adam Khalil 699,Consumer,1,2024-09-16
+700,C00700,Sara Khalil 700,Small Business,3,2021-06-09
+701,C00701,Youssef Tazi 701,Consumer,6,2023-10-18
+702,C00702,Nour Alaoui 702,Consumer,7,2023-11-23
+703,C00703,Adam El Fassi 703,Small Business,8,2023-05-21
+704,C00704,Lina Idrissi 704,Consumer,7,2024-03-16
+705,C00705,Adam Idrissi 705,Consumer,6,2022-04-05
+706,C00706,Sara Khalil 706,Small Business,5,2023-11-10
+707,C00707,Youssef El Fassi 707,Small Business,5,2023-06-05
+708,C00708,Adam Bennani 708,Consumer,3,2020-01-22
+709,C00709,Youssef Tazi 709,Small Business,7,2024-06-15
+710,C00710,Sara Idrissi 710,Consumer,10,2022-02-20
+711,C00711,Sara Alaoui 711,Small Business,11,2020-01-05
+712,C00712,Sara Idrissi 712,Corporate,10,2024-03-22
+713,C00713,Lina Khalil 713,Small Business,12,2020-08-14
+714,C00714,Adam Khalil 714,Corporate,3,2021-07-08
+715,C00715,Salma Tazi 715,Small Business,11,2020-01-06
+716,C00716,Nour Khalil 716,Corporate,12,2020-06-01
+717,C00717,Youssef El Fassi 717,Consumer,3,2022-08-18
+718,C00718,Nour Alaoui 718,Corporate,7,2020-09-18
+719,C00719,Lina El Fassi 719,Consumer,7,2022-07-17
+720,C00720,Youssef Idrissi 720,Corporate,7,2022-01-15
+721,C00721,Adam Khalil 721,Consumer,3,2020-04-22
+722,C00722,Salma Idrissi 722,Corporate,2,2024-02-15
+723,C00723,Nour Alaoui 723,Small Business,11,2021-08-10
+724,C00724,Amine Khalil 724,Corporate,12,2024-07-13
+725,C00725,Youssef El Fassi 725,Consumer,2,2020-07-24
+726,C00726,Youssef Idrissi 726,Corporate,10,2021-05-10
+727,C00727,Nour El Fassi 727,Consumer,1,2020-06-05
+728,C00728,Amine El Fassi 728,Consumer,6,2020-02-07
+729,C00729,Salma Tazi 729,Small Business,13,2022-04-11
+730,C00730,Youssef Khalil 730,Consumer,3,2021-07-16
+731,C00731,Omar El Fassi 731,Corporate,2,2022-10-11
+732,C00732,Omar Khalil 732,Consumer,6,2024-02-03
+733,C00733,Adam Alaoui 733,Corporate,3,2024-03-08
+734,C00734,Youssef El Fassi 734,Small Business,7,2023-12-22
+735,C00735,Sara El Fassi 735,Corporate,12,2021-07-18
+736,C00736,Amine Idrissi 736,Corporate,8,2022-12-30
+737,C00737,Amine Khalil 737,Small Business,11,2024-12-15
+738,C00738,Sara El Fassi 738,Consumer,11,2020-09-04
+739,C00739,Amine Alaoui 739,Consumer,2,2023-04-13
+740,C00740,Salma Tazi 740,Consumer,10,2024-03-03
+741,C00741,Youssef Alaoui 741,Corporate,12,2024-11-19
+742,C00742,Salma El Fassi 742,Consumer,13,2022-04-21
+743,C00743,Salma Khalil 743,Small Business,3,2020-03-16
+744,C00744,Adam Alaoui 744,Consumer,9,2021-03-15
+745,C00745,Youssef Idrissi 745,Consumer,11,2020-05-19
+746,C00746,Youssef El Fassi 746,Small Business,8,2021-12-03
+747,C00747,Salma Bennani 747,Consumer,5,2021-03-25
+748,C00748,Nour Khalil 748,Small Business,4,2023-08-17
+749,C00749,Salma Bennani 749,Consumer,1,2023-10-01
+750,C00750,Lina Bennani 750,Small Business,7,2023-03-30
+751,C00751,Sara El Fassi 751,Corporate,13,2024-12-17
+752,C00752,Youssef Idrissi 752,Small Business,8,2023-06-24
+753,C00753,Lina Bennani 753,Consumer,11,2023-09-16
+754,C00754,Sara Idrissi 754,Consumer,5,2023-04-08
+755,C00755,Salma Idrissi 755,Consumer,3,2021-03-28
+756,C00756,Lina Bennani 756,Consumer,10,2022-05-06
+757,C00757,Nour Bennani 757,Consumer,10,2020-09-02
+758,C00758,Sara Bennani 758,Consumer,12,2020-08-29
+759,C00759,Youssef Idrissi 759,Corporate,8,2022-10-09
+760,C00760,Omar Bennani 760,Small Business,12,2024-11-12
+761,C00761,Adam Khalil 761,Small Business,3,2022-03-29
+762,C00762,Youssef Idrissi 762,Corporate,9,2022-12-25
+763,C00763,Amine El Fassi 763,Consumer,13,2023-03-10
+764,C00764,Sara Alaoui 764,Corporate,4,2023-07-10
+765,C00765,Omar Bennani 765,Consumer,1,2020-05-04
+766,C00766,Nour Alaoui 766,Corporate,2,2022-10-28
+767,C00767,Salma Bennani 767,Corporate,4,2021-07-15
+768,C00768,Sara El Fassi 768,Small Business,11,2020-05-09
+769,C00769,Youssef Bennani 769,Consumer,5,2023-01-12
+770,C00770,Nour Khalil 770,Small Business,6,2024-09-22
+771,C00771,Youssef Bennani 771,Small Business,11,2022-08-15
+772,C00772,Lina Tazi 772,Consumer,1,2024-09-28
+773,C00773,Omar El Fassi 773,Corporate,9,2020-11-20
+774,C00774,Amine Khalil 774,Small Business,3,2023-04-03
+775,C00775,Omar Alaoui 775,Corporate,13,2024-09-30
+776,C00776,Lina Idrissi 776,Consumer,8,2023-04-05
+777,C00777,Sara Bennani 777,Consumer,5,2024-07-07
+778,C00778,Adam Idrissi 778,Small Business,4,2020-12-30
+779,C00779,Adam Khalil 779,Small Business,4,2021-11-13
+780,C00780,Sara El Fassi 780,Consumer,5,2023-09-01
+781,C00781,Omar Bennani 781,Consumer,1,2024-11-29
+782,C00782,Sara Khalil 782,Small Business,11,2020-03-17
+783,C00783,Salma Khalil 783,Corporate,9,2021-05-27
+784,C00784,Amine Alaoui 784,Small Business,1,2022-01-19
+785,C00785,Omar Khalil 785,Small Business,2,2023-06-20
+786,C00786,Adam Idrissi 786,Small Business,6,2020-12-16
+787,C00787,Nour Bennani 787,Corporate,7,2022-03-24
+788,C00788,Omar Alaoui 788,Corporate,7,2022-05-06
+789,C00789,Nour Tazi 789,Consumer,5,2024-05-13
+790,C00790,Nour Tazi 790,Small Business,5,2020-03-06
+791,C00791,Lina Idrissi 791,Consumer,6,2023-07-11
+792,C00792,Sara Bennani 792,Small Business,7,2024-11-23
+793,C00793,Lina Idrissi 793,Small Business,13,2024-09-08
+794,C00794,Lina Tazi 794,Consumer,6,2024-09-28
+795,C00795,Adam Bennani 795,Small Business,6,2022-12-28
+796,C00796,Amine Tazi 796,Small Business,10,2021-01-12
+797,C00797,Salma Bennani 797,Small Business,7,2024-10-05
+798,C00798,Omar Bennani 798,Small Business,8,2023-07-24
+799,C00799,Sara Khalil 799,Small Business,7,2020-10-10
+800,C00800,Nour Tazi 800,Consumer,8,2022-09-27
+801,C00801,Omar Alaoui 801,Small Business,4,2023-07-13
+802,C00802,Youssef Idrissi 802,Corporate,12,2020-04-30
+803,C00803,Adam Bennani 803,Corporate,4,2022-09-15
+804,C00804,Lina Bennani 804,Corporate,12,2023-02-23
+805,C00805,Amine Khalil 805,Consumer,7,2022-06-16
+806,C00806,Nour Tazi 806,Corporate,13,2023-03-21
+807,C00807,Salma Tazi 807,Small Business,2,2024-06-14
+808,C00808,Salma El Fassi 808,Small Business,1,2023-11-09
+809,C00809,Adam Alaoui 809,Corporate,1,2024-05-31
+810,C00810,Amine Idrissi 810,Corporate,6,2023-02-17
+811,C00811,Omar Tazi 811,Consumer,11,2021-10-21
+812,C00812,Sara Khalil 812,Consumer,3,2023-09-17
+813,C00813,Amine Khalil 813,Corporate,3,2024-12-06
+814,C00814,Omar Khalil 814,Corporate,3,2020-08-12
+815,C00815,Lina Alaoui 815,Corporate,8,2021-01-11
+816,C00816,Lina Bennani 816,Corporate,6,2020-03-04
+817,C00817,Adam Tazi 817,Small Business,11,2020-09-30
+818,C00818,Youssef Bennani 818,Small Business,3,2021-02-23
+819,C00819,Nour Tazi 819,Corporate,13,2020-08-25
+820,C00820,Omar Tazi 820,Corporate,5,2020-10-17
+821,C00821,Nour Alaoui 821,Corporate,3,2022-08-07
+822,C00822,Adam Idrissi 822,Consumer,7,2021-03-02
+823,C00823,Amine Tazi 823,Consumer,13,2020-11-17
+824,C00824,Sara Bennani 824,Corporate,10,2022-12-23
+825,C00825,Sara Khalil 825,Consumer,1,2024-02-23
+826,C00826,Sara Idrissi 826,Consumer,13,2023-10-06
+827,C00827,Amine Alaoui 827,Small Business,8,2022-07-21
+828,C00828,Salma Alaoui 828,Corporate,1,2024-03-19
+829,C00829,Lina Bennani 829,Small Business,12,2024-03-30
+830,C00830,Youssef Alaoui 830,Consumer,10,2021-02-14
+831,C00831,Youssef Tazi 831,Small Business,9,2023-02-11
+832,C00832,Nour El Fassi 832,Consumer,2,2020-12-25
+833,C00833,Sara Alaoui 833,Small Business,11,2021-08-27
+834,C00834,Omar Khalil 834,Consumer,13,2020-11-03
+835,C00835,Adam Bennani 835,Consumer,12,2021-10-30
+836,C00836,Youssef Bennani 836,Corporate,5,2022-12-11
+837,C00837,Amine Idrissi 837,Corporate,4,2021-11-04
+838,C00838,Adam Tazi 838,Small Business,6,2021-12-22
+839,C00839,Adam Idrissi 839,Small Business,4,2021-12-08
+840,C00840,Amine Idrissi 840,Consumer,1,2021-10-26
+841,C00841,Adam Alaoui 841,Small Business,4,2023-08-13
+842,C00842,Amine Tazi 842,Corporate,10,2020-10-28
+843,C00843,Nour Khalil 843,Corporate,10,2020-08-18
+844,C00844,Nour Tazi 844,Corporate,7,2021-06-10
+845,C00845,Omar Idrissi 845,Corporate,5,2021-08-27
+846,C00846,Lina Idrissi 846,Consumer,2,2022-05-05
+847,C00847,Adam Idrissi 847,Small Business,8,2020-12-18
+848,C00848,Lina Idrissi 848,Corporate,11,2024-04-19
+849,C00849,Lina Khalil 849,Small Business,8,2022-09-25
+850,C00850,Nour El Fassi 850,Corporate,6,2024-08-15
+851,C00851,Nour El Fassi 851,Consumer,6,2023-10-03
+852,C00852,Amine Bennani 852,Small Business,10,2021-09-19
+853,C00853,Adam Idrissi 853,Consumer,7,2022-07-19
+854,C00854,Sara Tazi 854,Small Business,12,2020-09-19
+855,C00855,Omar Alaoui 855,Consumer,5,2021-06-15
+856,C00856,Youssef Tazi 856,Consumer,5,2020-02-13
+857,C00857,Lina Alaoui 857,Small Business,6,2021-05-25
+858,C00858,Amine Idrissi 858,Corporate,6,2022-01-08
+859,C00859,Lina Alaoui 859,Consumer,9,2022-01-04
+860,C00860,Amine Khalil 860,Consumer,9,2023-06-04
+861,C00861,Salma Khalil 861,Corporate,10,2024-07-20
+862,C00862,Sara Idrissi 862,Corporate,1,2023-03-28
+863,C00863,Amine Alaoui 863,Small Business,5,2020-01-07
+864,C00864,Amine Khalil 864,Corporate,5,2023-04-15
+865,C00865,Lina Bennani 865,Consumer,13,2020-04-23
+866,C00866,Amine Alaoui 866,Corporate,7,2023-02-03
+867,C00867,Lina Idrissi 867,Consumer,1,2023-12-14
+868,C00868,Nour Alaoui 868,Corporate,1,2021-02-08
+869,C00869,Omar Alaoui 869,Consumer,7,2024-07-04
+870,C00870,Lina Bennani 870,Corporate,3,2024-10-11
+871,C00871,Amine Tazi 871,Small Business,3,2023-02-22
+872,C00872,Nour Bennani 872,Corporate,9,2024-11-19
+873,C00873,Amine Alaoui 873,Consumer,7,2020-03-23
+874,C00874,Sara Khalil 874,Corporate,7,2020-08-06
+875,C00875,Lina Bennani 875,Small Business,6,2021-10-01
+876,C00876,Omar Alaoui 876,Consumer,8,2021-02-10
+877,C00877,Youssef Idrissi 877,Consumer,8,2021-05-17
+878,C00878,Omar Tazi 878,Small Business,3,2020-02-14
+879,C00879,Nour Khalil 879,Corporate,9,2021-03-24
+880,C00880,Amine Bennani 880,Corporate,8,2024-04-07
+881,C00881,Omar Idrissi 881,Small Business,10,2021-03-17
+882,C00882,Adam Alaoui 882,Small Business,7,2020-07-08
+883,C00883,Nour El Fassi 883,Consumer,6,2024-03-20
+884,C00884,Omar Khalil 884,Consumer,3,2021-10-06
+885,C00885,Youssef Khalil 885,Corporate,3,2023-09-07
+886,C00886,Nour Bennani 886,Consumer,12,2021-09-09
+887,C00887,Amine Tazi 887,Consumer,6,2020-11-16
+888,C00888,Adam Idrissi 888,Consumer,13,2024-02-23
+889,C00889,Adam Khalil 889,Corporate,13,2022-10-07
+890,C00890,Sara Tazi 890,Small Business,2,2021-11-09
+891,C00891,Lina Alaoui 891,Small Business,3,2023-03-26
+892,C00892,Youssef El Fassi 892,Small Business,8,2020-11-03
+893,C00893,Lina Tazi 893,Small Business,8,2020-04-08
+894,C00894,Amine Idrissi 894,Corporate,4,2024-07-05
+895,C00895,Lina Khalil 895,Small Business,1,2022-05-08
+896,C00896,Nour Bennani 896,Corporate,8,2023-12-19
+897,C00897,Adam Khalil 897,Corporate,11,2020-05-15
+898,C00898,Adam El Fassi 898,Corporate,11,2023-01-03
+899,C00899,Amine Tazi 899,Corporate,7,2020-12-04
+900,C00900,Sara Bennani 900,Consumer,2,2024-01-23
+901,C00901,Youssef Bennani 901,Small Business,2,2020-07-02
+902,C00902,Amine Alaoui 902,Consumer,2,2020-11-10
+903,C00903,Lina Bennani 903,Consumer,2,2020-04-09
+904,C00904,Adam Bennani 904,Small Business,3,2023-08-24
+905,C00905,Salma Bennani 905,Consumer,6,2023-08-27
+906,C00906,Salma El Fassi 906,Small Business,9,2023-10-11
+907,C00907,Adam Tazi 907,Small Business,6,2023-08-30
+908,C00908,Sara Idrissi 908,Small Business,3,2021-10-02
+909,C00909,Adam Bennani 909,Corporate,8,2023-08-16
+910,C00910,Omar Alaoui 910,Small Business,8,2023-01-28
+911,C00911,Salma El Fassi 911,Corporate,12,2021-05-18
+912,C00912,Lina Idrissi 912,Small Business,13,2021-03-13
+913,C00913,Youssef Idrissi 913,Consumer,5,2024-03-16
+914,C00914,Adam Alaoui 914,Corporate,2,2022-03-31
+915,C00915,Salma Idrissi 915,Consumer,6,2024-10-03
+916,C00916,Omar Idrissi 916,Small Business,11,2021-10-04
+917,C00917,Omar Alaoui 917,Small Business,3,2024-08-22
+918,C00918,Lina Khalil 918,Consumer,10,2022-04-01
+919,C00919,Youssef Idrissi 919,Consumer,11,2024-03-02
+920,C00920,Lina Khalil 920,Small Business,6,2023-12-10
+921,C00921,Lina Idrissi 921,Corporate,12,2020-04-27
+922,C00922,Amine Bennani 922,Small Business,11,2021-12-16
+923,C00923,Adam Tazi 923,Consumer,1,2022-07-29
+924,C00924,Adam Tazi 924,Consumer,9,2022-05-16
+925,C00925,Salma Idrissi 925,Small Business,1,2021-05-05
+926,C00926,Youssef Idrissi 926,Corporate,13,2024-07-16
+927,C00927,Salma Alaoui 927,Corporate,2,2022-06-21
+928,C00928,Lina El Fassi 928,Corporate,5,2024-07-03
+929,C00929,Amine Tazi 929,Small Business,4,2024-10-02
+930,C00930,Omar Bennani 930,Consumer,9,2021-05-21
+931,C00931,Amine Bennani 931,Corporate,9,2023-04-02
+932,C00932,Adam Alaoui 932,Consumer,9,2024-03-23
+933,C00933,Adam Bennani 933,Small Business,9,2022-06-02
+934,C00934,Omar Idrissi 934,Consumer,12,2023-04-25
+935,C00935,Omar El Fassi 935,Corporate,7,2022-08-05
+936,C00936,Nour Alaoui 936,Corporate,11,2022-01-22
+937,C00937,Sara Bennani 937,Small Business,7,2022-05-18
+938,C00938,Lina El Fassi 938,Small Business,3,2023-01-02
+939,C00939,Adam Tazi 939,Corporate,13,2022-02-09
+940,C00940,Youssef El Fassi 940,Small Business,5,2024-03-26
+941,C00941,Salma Bennani 941,Consumer,10,2024-06-02
+942,C00942,Omar Alaoui 942,Corporate,9,2024-03-20
+943,C00943,Sara Alaoui 943,Small Business,4,2022-02-21
+944,C00944,Omar Alaoui 944,Small Business,9,2024-04-04
+945,C00945,Youssef Bennani 945,Consumer,13,2020-10-26
+946,C00946,Sara El Fassi 946,Corporate,13,2024-12-19
+947,C00947,Adam Bennani 947,Consumer,4,2020-12-14
+948,C00948,Youssef Bennani 948,Corporate,10,2024-05-17
+949,C00949,Omar El Fassi 949,Small Business,11,2020-07-31
+950,C00950,Lina Idrissi 950,Small Business,13,2023-03-17
+951,C00951,Sara Idrissi 951,Consumer,13,2021-03-05
+952,C00952,Youssef El Fassi 952,Consumer,12,2023-12-07
+953,C00953,Salma Bennani 953,Corporate,1,2021-03-05
+954,C00954,Salma Alaoui 954,Corporate,10,2022-04-01
+955,C00955,Nour El Fassi 955,Small Business,6,2023-11-16
+956,C00956,Sara Khalil 956,Consumer,4,2022-01-23
+957,C00957,Adam El Fassi 957,Consumer,2,2021-11-23
+958,C00958,Lina Alaoui 958,Small Business,2,2022-05-25
+959,C00959,Nour Khalil 959,Small Business,6,2021-08-26
+960,C00960,Lina Alaoui 960,Small Business,1,2020-08-19
+961,C00961,Youssef El Fassi 961,Consumer,7,2022-09-05
+962,C00962,Amine El Fassi 962,Small Business,7,2023-10-27
+963,C00963,Nour Khalil 963,Small Business,9,2024-08-07
+964,C00964,Omar Tazi 964,Consumer,7,2020-06-01
+965,C00965,Youssef Alaoui 965,Small Business,2,2023-05-13
+966,C00966,Adam Bennani 966,Corporate,5,2023-10-10
+967,C00967,Omar Tazi 967,Corporate,4,2024-10-26
+968,C00968,Amine Alaoui 968,Small Business,8,2024-01-05
+969,C00969,Lina El Fassi 969,Consumer,9,2022-05-30
+970,C00970,Adam Tazi 970,Consumer,1,2022-06-22
+971,C00971,Youssef Khalil 971,Small Business,11,2023-07-10
+972,C00972,Salma El Fassi 972,Consumer,6,2024-12-05
+973,C00973,Adam Idrissi 973,Corporate,3,2021-09-28
+974,C00974,Omar Idrissi 974,Corporate,8,2022-05-23
+975,C00975,Nour Idrissi 975,Corporate,5,2023-12-28
+976,C00976,Nour Tazi 976,Corporate,7,2021-01-14
+977,C00977,Sara Idrissi 977,Small Business,7,2022-05-25
+978,C00978,Lina Bennani 978,Small Business,7,2022-04-08
+979,C00979,Amine Tazi 979,Corporate,12,2022-01-16
+980,C00980,Amine Tazi 980,Consumer,13,2020-03-25
+981,C00981,Omar Khalil 981,Small Business,10,2022-04-24
+982,C00982,Youssef Khalil 982,Consumer,1,2020-11-08
+983,C00983,Sara Khalil 983,Small Business,11,2024-06-12
+984,C00984,Youssef Khalil 984,Corporate,12,2021-04-18
+985,C00985,Salma Idrissi 985,Small Business,10,2021-07-17
+986,C00986,Omar Bennani 986,Small Business,10,2022-06-25
+987,C00987,Amine El Fassi 987,Corporate,7,2023-09-08
+988,C00988,Youssef Tazi 988,Small Business,8,2023-08-10
+989,C00989,Lina Idrissi 989,Small Business,13,2024-06-17
+990,C00990,Adam Khalil 990,Small Business,6,2023-03-30
+991,C00991,Sara Idrissi 991,Corporate,13,2020-12-15
+992,C00992,Omar El Fassi 992,Corporate,4,2024-10-02
+993,C00993,Salma Bennani 993,Small Business,7,2022-05-30
+994,C00994,Amine Khalil 994,Consumer,13,2021-11-23
+995,C00995,Omar Tazi 995,Small Business,6,2022-07-20
+996,C00996,Sara Tazi 996,Small Business,2,2023-02-15
+997,C00997,Sara El Fassi 997,Small Business,1,2022-11-13
+998,C00998,Youssef Khalil 998,Consumer,7,2022-05-21
+999,C00999,Omar Bennani 999,Small Business,3,2021-04-22
+1000,C01000,Adam Tazi 1000,Consumer,12,2022-11-11
+1001,C01001,Lina Bennani 1001,Small Business,3,2024-03-13
+1002,C01002,Lina Alaoui 1002,Small Business,3,2021-03-07
+1003,C01003,Sara Khalil 1003,Small Business,9,2020-12-30
+1004,C01004,Nour Khalil 1004,Small Business,4,2020-10-16
+1005,C01005,Adam Idrissi 1005,Small Business,10,2021-01-20
+1006,C01006,Nour Bennani 1006,Consumer,7,2021-04-08
+1007,C01007,Nour El Fassi 1007,Small Business,3,2021-12-26
+1008,C01008,Nour Tazi 1008,Consumer,13,2020-02-10
+1009,C01009,Amine Alaoui 1009,Consumer,11,2024-01-10
+1010,C01010,Nour Alaoui 1010,Consumer,3,2023-08-09
+1011,C01011,Lina Bennani 1011,Consumer,9,2023-07-10
+1012,C01012,Sara Idrissi 1012,Small Business,12,2022-11-10
+1013,C01013,Sara El Fassi 1013,Consumer,3,2020-01-20
+1014,C01014,Nour Khalil 1014,Consumer,7,2023-09-13
+1015,C01015,Omar El Fassi 1015,Corporate,3,2021-11-03
+1016,C01016,Omar Khalil 1016,Small Business,6,2021-03-08
+1017,C01017,Sara Tazi 1017,Small Business,12,2021-11-28
+1018,C01018,Lina Tazi 1018,Corporate,9,2020-12-29
+1019,C01019,Nour Alaoui 1019,Small Business,11,2024-04-21
+1020,C01020,Sara Tazi 1020,Consumer,2,2023-12-27
+1021,C01021,Nour El Fassi 1021,Small Business,7,2021-08-04
+1022,C01022,Adam Idrissi 1022,Corporate,4,2024-05-21
+1023,C01023,Sara Bennani 1023,Corporate,7,2020-12-13
+1024,C01024,Nour Alaoui 1024,Consumer,10,2023-03-26
+1025,C01025,Lina Khalil 1025,Corporate,13,2024-10-14
+1026,C01026,Sara Bennani 1026,Small Business,6,2023-03-31
+1027,C01027,Amine Alaoui 1027,Consumer,7,2022-08-08
+1028,C01028,Sara Khalil 1028,Consumer,9,2024-06-10
+1029,C01029,Sara Bennani 1029,Small Business,10,2024-11-16
+1030,C01030,Nour Alaoui 1030,Corporate,11,2023-10-02
+1031,C01031,Lina Bennani 1031,Consumer,4,2024-10-09
+1032,C01032,Adam Alaoui 1032,Small Business,12,2023-09-29
+1033,C01033,Nour Khalil 1033,Small Business,11,2021-01-31
+1034,C01034,Omar Khalil 1034,Consumer,2,2023-01-02
+1035,C01035,Amine Bennani 1035,Corporate,9,2022-08-27
+1036,C01036,Lina El Fassi 1036,Small Business,6,2020-01-17
+1037,C01037,Youssef Tazi 1037,Consumer,13,2021-02-11
+1038,C01038,Salma Alaoui 1038,Consumer,3,2021-03-19
+1039,C01039,Nour Bennani 1039,Small Business,8,2023-11-18
+1040,C01040,Nour Idrissi 1040,Corporate,2,2021-05-07
+1041,C01041,Adam Bennani 1041,Small Business,9,2023-09-17
+1042,C01042,Amine Alaoui 1042,Corporate,4,2020-11-14
+1043,C01043,Amine Idrissi 1043,Small Business,1,2022-09-14
+1044,C01044,Amine Khalil 1044,Corporate,9,2024-04-27
+1045,C01045,Nour Bennani 1045,Small Business,2,2024-06-21
+1046,C01046,Nour El Fassi 1046,Small Business,8,2023-05-16
+1047,C01047,Adam El Fassi 1047,Consumer,2,2021-09-07
+1048,C01048,Omar El Fassi 1048,Consumer,13,2021-09-01
+1049,C01049,Omar El Fassi 1049,Corporate,12,2020-01-17
+1050,C01050,Youssef Alaoui 1050,Consumer,13,2023-12-10
+1051,C01051,Lina Alaoui 1051,Corporate,1,2021-12-06
+1052,C01052,Nour Tazi 1052,Corporate,11,2020-08-26
+1053,C01053,Amine Khalil 1053,Small Business,2,2020-06-20
+1054,C01054,Amine Tazi 1054,Consumer,11,2022-05-05
+1055,C01055,Adam Idrissi 1055,Corporate,7,2021-01-30
+1056,C01056,Omar Tazi 1056,Consumer,13,2022-05-21
+1057,C01057,Salma Bennani 1057,Small Business,10,2023-09-08
+1058,C01058,Omar El Fassi 1058,Small Business,1,2024-02-11
+1059,C01059,Sara Idrissi 1059,Corporate,11,2022-07-26
+1060,C01060,Sara El Fassi 1060,Corporate,12,2023-08-25
+1061,C01061,Adam Tazi 1061,Small Business,3,2023-06-03
+1062,C01062,Youssef Alaoui 1062,Consumer,10,2023-08-25
+1063,C01063,Amine Alaoui 1063,Small Business,6,2023-04-23
+1064,C01064,Amine El Fassi 1064,Small Business,4,2022-04-06
+1065,C01065,Amine Khalil 1065,Small Business,7,2024-04-25
+1066,C01066,Nour El Fassi 1066,Consumer,11,2020-07-18
+1067,C01067,Nour Khalil 1067,Consumer,2,2024-06-28
+1068,C01068,Salma Bennani 1068,Consumer,4,2024-01-13
+1069,C01069,Youssef Khalil 1069,Small Business,12,2022-10-22
+1070,C01070,Nour Tazi 1070,Consumer,6,2023-07-24
+1071,C01071,Sara Bennani 1071,Small Business,6,2021-09-12
+1072,C01072,Sara Idrissi 1072,Small Business,7,2024-05-09
+1073,C01073,Youssef Bennani 1073,Consumer,3,2021-09-07
+1074,C01074,Nour Khalil 1074,Small Business,10,2024-02-16
+1075,C01075,Lina Tazi 1075,Small Business,11,2022-04-11
+1076,C01076,Omar Bennani 1076,Corporate,6,2021-09-19
+1077,C01077,Amine Bennani 1077,Consumer,9,2024-11-30
+1078,C01078,Sara El Fassi 1078,Corporate,11,2024-03-01
+1079,C01079,Amine Idrissi 1079,Small Business,13,2023-07-18
+1080,C01080,Salma El Fassi 1080,Consumer,9,2020-08-14
+1081,C01081,Amine Alaoui 1081,Corporate,5,2022-04-03
+1082,C01082,Sara Khalil 1082,Small Business,12,2024-06-22
+1083,C01083,Adam Khalil 1083,Consumer,9,2023-08-16
+1084,C01084,Lina Alaoui 1084,Small Business,7,2023-01-25
+1085,C01085,Youssef Idrissi 1085,Corporate,6,2022-11-18
+1086,C01086,Lina Bennani 1086,Consumer,2,2024-10-24
+1087,C01087,Nour Bennani 1087,Consumer,8,2020-04-01
+1088,C01088,Omar Tazi 1088,Consumer,11,2024-03-23
+1089,C01089,Salma Tazi 1089,Consumer,3,2023-08-19
+1090,C01090,Adam Tazi 1090,Corporate,1,2022-09-17
+1091,C01091,Omar Tazi 1091,Consumer,7,2022-07-29
+1092,C01092,Nour Idrissi 1092,Consumer,3,2020-02-23
+1093,C01093,Omar Tazi 1093,Consumer,7,2022-05-20
+1094,C01094,Omar El Fassi 1094,Consumer,2,2023-02-08
+1095,C01095,Youssef Idrissi 1095,Corporate,7,2020-06-06
+1096,C01096,Nour Alaoui 1096,Corporate,7,2024-01-12
+1097,C01097,Omar Idrissi 1097,Consumer,4,2023-12-16
+1098,C01098,Lina Khalil 1098,Small Business,9,2023-04-09
+1099,C01099,Sara Idrissi 1099,Small Business,6,2022-08-12
+1100,C01100,Salma Khalil 1100,Corporate,13,2022-12-02
+1101,C01101,Youssef Tazi 1101,Consumer,3,2020-08-15
+1102,C01102,Youssef Khalil 1102,Corporate,7,2024-06-27
+1103,C01103,Nour Bennani 1103,Corporate,2,2023-06-09
+1104,C01104,Omar Khalil 1104,Consumer,4,2022-05-28
+1105,C01105,Nour Alaoui 1105,Consumer,12,2023-04-15
+1106,C01106,Salma Alaoui 1106,Corporate,10,2023-02-09
+1107,C01107,Lina Bennani 1107,Consumer,2,2023-09-15
+1108,C01108,Nour Tazi 1108,Corporate,3,2022-08-04
+1109,C01109,Salma Alaoui 1109,Consumer,10,2020-05-07
+1110,C01110,Salma Idrissi 1110,Small Business,10,2024-03-29
+1111,C01111,Youssef Khalil 1111,Consumer,1,2021-08-31
+1112,C01112,Salma Khalil 1112,Consumer,4,2021-07-19
+1113,C01113,Salma Khalil 1113,Small Business,7,2021-11-22
+1114,C01114,Youssef Tazi 1114,Small Business,5,2022-01-11
+1115,C01115,Nour Bennani 1115,Consumer,9,2023-05-07
+1116,C01116,Lina Idrissi 1116,Corporate,10,2023-08-21
+1117,C01117,Nour Idrissi 1117,Corporate,4,2024-10-13
+1118,C01118,Adam Bennani 1118,Consumer,13,2022-07-04
+1119,C01119,Salma Tazi 1119,Consumer,4,2022-07-27
+1120,C01120,Nour Alaoui 1120,Small Business,5,2022-06-23
+1121,C01121,Sara Bennani 1121,Small Business,12,2020-11-29
+1122,C01122,Adam Khalil 1122,Small Business,10,2021-02-28
+1123,C01123,Omar El Fassi 1123,Small Business,7,2020-06-17
+1124,C01124,Omar Tazi 1124,Small Business,9,2020-12-12
+1125,C01125,Adam Idrissi 1125,Small Business,1,2022-11-09
+1126,C01126,Nour Khalil 1126,Consumer,13,2020-02-15
+1127,C01127,Lina Bennani 1127,Consumer,13,2022-01-24
+1128,C01128,Lina Bennani 1128,Corporate,5,2022-12-18
+1129,C01129,Sara Tazi 1129,Small Business,1,2024-11-28
+1130,C01130,Adam Bennani 1130,Consumer,3,2023-03-20
+1131,C01131,Lina Tazi 1131,Consumer,7,2022-04-07
+1132,C01132,Amine Tazi 1132,Small Business,7,2021-08-21
+1133,C01133,Amine Idrissi 1133,Small Business,8,2022-10-18
+1134,C01134,Amine Bennani 1134,Corporate,7,2021-07-09
+1135,C01135,Amine Alaoui 1135,Corporate,8,2023-05-26
+1136,C01136,Sara Tazi 1136,Consumer,4,2022-08-23
+1137,C01137,Sara Khalil 1137,Corporate,3,2020-04-25
+1138,C01138,Adam Bennani 1138,Small Business,13,2023-09-25
+1139,C01139,Salma Tazi 1139,Corporate,4,2022-07-28
+1140,C01140,Adam Tazi 1140,Corporate,1,2024-07-15
+1141,C01141,Omar Tazi 1141,Corporate,11,2022-05-13
+1142,C01142,Lina Alaoui 1142,Small Business,5,2020-07-11
+1143,C01143,Nour Idrissi 1143,Small Business,13,2022-12-17
+1144,C01144,Adam Idrissi 1144,Small Business,7,2023-06-05
+1145,C01145,Lina Idrissi 1145,Small Business,12,2023-11-11
+1146,C01146,Salma El Fassi 1146,Consumer,9,2023-05-22
+1147,C01147,Lina Tazi 1147,Consumer,10,2022-12-28
+1148,C01148,Adam Bennani 1148,Small Business,11,2022-08-24
+1149,C01149,Lina Bennani 1149,Consumer,3,2023-09-03
+1150,C01150,Nour Khalil 1150,Consumer,13,2022-04-20
+1151,C01151,Youssef El Fassi 1151,Consumer,13,2023-11-08
+1152,C01152,Sara Bennani 1152,Small Business,12,2020-05-08
+1153,C01153,Omar Khalil 1153,Consumer,7,2020-01-05
+1154,C01154,Sara Bennani 1154,Small Business,5,2023-09-05
+1155,C01155,Omar Bennani 1155,Corporate,10,2022-12-24
+1156,C01156,Omar Khalil 1156,Corporate,5,2020-06-21
+1157,C01157,Nour El Fassi 1157,Small Business,10,2022-10-24
+1158,C01158,Lina El Fassi 1158,Corporate,12,2022-03-16
+1159,C01159,Omar Bennani 1159,Small Business,8,2021-01-14
+1160,C01160,Salma El Fassi 1160,Consumer,7,2024-06-15
+1161,C01161,Lina Tazi 1161,Corporate,13,2022-10-07
+1162,C01162,Nour Alaoui 1162,Small Business,12,2023-03-30
+1163,C01163,Omar El Fassi 1163,Corporate,8,2022-12-05
+1164,C01164,Amine Bennani 1164,Small Business,11,2023-06-13
+1165,C01165,Adam Bennani 1165,Corporate,6,2021-11-07
+1166,C01166,Adam Idrissi 1166,Small Business,12,2023-02-11
+1167,C01167,Salma El Fassi 1167,Small Business,10,2020-11-03
+1168,C01168,Omar Idrissi 1168,Corporate,13,2023-12-24
+1169,C01169,Amine Tazi 1169,Consumer,11,2021-05-22
+1170,C01170,Amine El Fassi 1170,Consumer,4,2022-11-13
+1171,C01171,Salma Idrissi 1171,Corporate,2,2020-07-19
+1172,C01172,Youssef Idrissi 1172,Small Business,11,2024-12-15
+1173,C01173,Nour Tazi 1173,Consumer,3,2023-05-28
+1174,C01174,Sara Alaoui 1174,Consumer,2,2023-02-14
+1175,C01175,Adam El Fassi 1175,Small Business,4,2022-02-13
+1176,C01176,Amine Bennani 1176,Small Business,7,2020-06-04
+1177,C01177,Sara Idrissi 1177,Consumer,2,2022-06-23
+1178,C01178,Omar Bennani 1178,Corporate,13,2021-04-05
+1179,C01179,Adam Alaoui 1179,Corporate,5,2022-07-22
+1180,C01180,Amine Bennani 1180,Consumer,3,2021-04-27
+1181,C01181,Youssef Khalil 1181,Small Business,8,2024-10-12
+1182,C01182,Lina Tazi 1182,Corporate,11,2024-08-23
+1183,C01183,Salma Alaoui 1183,Small Business,2,2022-10-12
+1184,C01184,Salma El Fassi 1184,Small Business,10,2020-01-28
+1185,C01185,Lina Alaoui 1185,Corporate,11,2023-02-22
+1186,C01186,Youssef Tazi 1186,Corporate,4,2022-10-12
+1187,C01187,Omar Bennani 1187,Consumer,2,2023-01-02
+1188,C01188,Amine Khalil 1188,Corporate,2,2023-06-03
+1189,C01189,Salma Idrissi 1189,Small Business,7,2021-11-07
+1190,C01190,Nour El Fassi 1190,Corporate,3,2021-04-29
+1191,C01191,Salma Bennani 1191,Corporate,13,2022-10-15
+1192,C01192,Lina Idrissi 1192,Corporate,4,2021-09-10
+1193,C01193,Amine Alaoui 1193,Corporate,7,2023-07-15
+1194,C01194,Lina Bennani 1194,Consumer,11,2022-09-11
+1195,C01195,Nour Bennani 1195,Consumer,11,2023-11-15
+1196,C01196,Amine Idrissi 1196,Small Business,9,2022-12-23
+1197,C01197,Adam Khalil 1197,Small Business,11,2023-06-30
+1198,C01198,Salma Alaoui 1198,Small Business,3,2022-02-17
+1199,C01199,Salma El Fassi 1199,Small Business,12,2022-10-22
+1200,C01200,Adam El Fassi 1200,Corporate,4,2023-04-14

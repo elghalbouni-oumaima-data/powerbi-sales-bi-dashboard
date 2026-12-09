@@ -1,0 +1,5 @@
+﻿ShippingKey,ShipMode,Carrier
+1,Standard,Atlas Post
+2,Express,Maghreb Express
+3,Same Day,CityDash
+4,Economy,Atlas Post

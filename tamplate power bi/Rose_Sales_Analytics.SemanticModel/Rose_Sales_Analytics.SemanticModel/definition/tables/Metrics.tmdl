@@ -1,0 +1,75 @@
+table Metrics
+  column MeasureGroup
+    dataType: string
+    isHidden: true
+    sourceColumn: MeasureGroup
+  measure 'Total Sales' = SUM(FactSales[SalesAmount])
+    formatString: $#,0.00
+    displayFolder: Sales
+  measure 'Total Cost' = SUM(FactSales[CostAmount])
+    formatString: $#,0.00
+    displayFolder: Profitability
+  measure 'Total Profit' = [Total Sales] - [Total Cost]
+    formatString: $#,0.00
+    displayFolder: Profitability
+  measure 'Profit Margin %' = DIVIDE([Total Profit], [Total Sales])
+    formatString: 0.0%
+    displayFolder: Profitability
+  measure 'Total Orders' = DISTINCTCOUNT(FactSales[OrderID])
+    formatString: #,0
+    displayFolder: Orders & shipping
+  measure 'Quantity Sold' = SUM(FactSales[Quantity])
+    formatString: #,0
+    displayFolder: Sales
+  measure 'Distinct Customers' = DISTINCTCOUNT(FactSales[CustomerKey])
+    formatString: #,0
+    displayFolder: Customers
+  measure 'Average Order Value' = DIVIDE([Total Sales], [Total Orders])
+    formatString: $#,0.00
+    displayFolder: Orders & shipping
+  measure 'Sales YTD' = TOTALYTD([Total Sales], DimDate[Date])
+    formatString: $#,0.00
+    displayFolder: Sales time
+  measure 'Sales Previous Year' = CALCULATE([Total Sales], DATEADD(DimDate[Date], -1, YEAR))
+    formatString: $#,0.00
+    displayFolder: Sales time
+  measure 'Sales Growth %' = DIVIDE([Total Sales] - [Sales Previous Year], [Sales Previous Year])
+    formatString: 0.0%
+    displayFolder: Sales time
+  measure 'Average Delivery Time' = AVERAGEX(FILTER(FactSales, FactSales[OrderStatus] = "Delivered" && NOT ISBLANK(FactSales[DeliveryDate])), DATEDIFF(FactSales[OrderDate], FactSales[DeliveryDate], DAY))
+    formatString: 0.0 "days"
+    displayFolder: Orders & shipping
+  measure 'Delivered Orders' = CALCULATE([Total Orders], FactSales[OrderStatus] = "Delivered")
+    formatString: #,0
+    displayFolder: Orders & shipping
+  measure 'Pending Orders' = CALCULATE([Total Orders], FactSales[OrderStatus] = "Pending")
+    formatString: #,0
+    displayFolder: Orders & shipping
+  measure 'Cancelled Orders' = CALCULATE([Total Orders], FactSales[OrderStatus] = "Cancelled")
+    formatString: #,0
+    displayFolder: Orders & shipping
+  measure 'Total Products' = DISTINCTCOUNT(DimProduct[ProductKey])
+    formatString: #,0
+    displayFolder: Sales
+  measure 'Product Revenue' = [Total Sales]
+    formatString: $#,0.00
+    displayFolder: Sales
+  measure 'Average Selling Price' = DIVIDE([Total Sales], [Quantity Sold])
+    formatString: $#,0.00
+    displayFolder: Sales
+  measure 'New Customers' = COUNTROWS(FILTER(ADDCOLUMNS(VALUES(DimCustomer[CustomerKey]), "FirstOrder", CALCULATE(MIN(FactSales[OrderDate]), REMOVEFILTERS(DimDate))), [FirstOrder] >= MIN(DimDate[Date]) && [FirstOrder] <= MAX(DimDate[Date])))
+    formatString: #,0
+    displayFolder: Customers
+  measure 'Returning Customers' = COUNTROWS(FILTER(VALUES(DimCustomer[CustomerKey]), CALCULATE(DISTINCTCOUNT(FactSales[OrderID])) > 1))
+    formatString: #,0
+    displayFolder: Customers
+  measure 'Orders per Customer' = DIVIDE([Total Orders], [Distinct Customers])
+    formatString: 0.0
+    displayFolder: Customers
+  measure 'Bridge Amount' = SWITCH(SELECTEDVALUE(Bridge[Step]), "Revenue", [Total Sales], "Cost", -[Total Cost], "Profit", [Total Profit])
+    formatString: $#,0.00
+    displayFolder: Sales
+  partition Metrics = m
+    mode: import
+    source =
+      #table(type table [MeasureGroup = text], {{"Metrics"}})

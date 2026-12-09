@@ -1,0 +1,9 @@
+table Bridge
+  column Step
+    dataType: string
+    summarizeBy: none
+    sourceColumn: Step
+  partition Bridge = m
+    mode: import
+    source =
+      #table(type table [Step = text], {{"Revenue"}, {"Cost"}, {"Profit"}})
