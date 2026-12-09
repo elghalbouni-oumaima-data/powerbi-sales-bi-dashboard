@@ -1,0 +1,70 @@
+table DimProduct
+	lineageTag: 142b0fc2-e19f-44e6-bc89-2b1a7a3c394d
+
+	column ProductKey
+		dataType: int64
+		lineageTag: f8b1e6f6-3bbf-4f88-b495-419f85cbc5aa
+		summarizeBy: sum
+		sourceColumn: ProductKey
+
+	column ProductID
+		dataType: string
+		lineageTag: aaf0c7ab-c037-42ac-ac47-5e5e2dcb317e
+		summarizeBy: none
+		sourceColumn: ProductID
+
+	column ProductName
+		dataType: string
+		lineageTag: af87276f-7394-47c5-9956-cc7ccb1e8cb6
+		summarizeBy: none
+		sourceColumn: ProductName
+
+	column Category
+		dataType: string
+		lineageTag: 6e5779b9-30f9-4176-a9ab-5656c9321bce
+		summarizeBy: none
+		sourceColumn: Category
+
+	column Subcategory
+		dataType: string
+		lineageTag: 89e01b06-2a8c-4826-9a63-081f465a28cd
+		summarizeBy: none
+		sourceColumn: Subcategory
+
+	column UnitPrice
+		dataType: double
+		lineageTag: 55d2ed3d-4249-461a-8be8-42d648e87e33
+		summarizeBy: sum
+		sourceColumn: UnitPrice
+
+	column UnitCost
+		dataType: double
+		lineageTag: fd2f4fc7-dfb6-4217-b178-0aa243e4b15d
+		summarizeBy: sum
+		sourceColumn: UnitCost
+
+	hierarchy Product
+		lineageTag: 6a09eb6b-b0bb-4998-9a7e-d922dcedc980
+
+		level Category
+			lineageTag: 92163730-2e3b-4ada-936c-1416384f7185
+			column: Category
+
+		level Subcategory
+			lineageTag: 7ba787b3-22ce-4bec-b277-6a4da89f7fe1
+			column: Subcategory
+
+		level Product
+			lineageTag: 0d3feae8-8609-4977-b879-420cbe09a6ae
+			column: ProductName
+
+	partition DimProduct = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Admin\Downloads\rose powerBi\data\DimProduct.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"ProductKey", Int64.Type}, {"ProductID", type text}, {"ProductName", type text}, {"Category", type text}, {"Subcategory", type text}, {"UnitPrice", type number}, {"UnitCost", type number}}, "en-US")
+				in
+				    Typed
+

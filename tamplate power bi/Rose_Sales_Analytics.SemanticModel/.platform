@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Rose_Sales_Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c9ed0008-42bc-49b9-9c2f-28b290cc64a8"
+  }
+}

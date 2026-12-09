@@ -1,0 +1,13 @@
+table Bridge
+	lineageTag: 96668b60-2a85-4127-81c9-f824aea144bc
+
+	column Step
+		dataType: string
+		lineageTag: 64fe68ca-c11e-4f0d-b13c-e4871a065609
+		summarizeBy: none
+		sourceColumn: Step
+
+	partition Bridge = m
+		mode: import
+		source = #table(type table [Step = text], {{"Revenue"}, {"Cost"}, {"Profit"}})
+

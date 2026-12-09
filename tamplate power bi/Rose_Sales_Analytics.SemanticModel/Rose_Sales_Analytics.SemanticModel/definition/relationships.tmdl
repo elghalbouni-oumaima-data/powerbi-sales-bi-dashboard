@@ -1,0 +1,30 @@
+relationship d0465827-d152-4100-a6df-11b10a9fdb30
+  fromColumn: FactSales.DateKey
+  toColumn: DimDate.DateKey
+  fromCardinality: many
+  toCardinality: one
+  crossFilteringBehavior: oneDirection
+relationship 27a1d93b-4277-42ec-9edb-ebde0ec08964
+  fromColumn: FactSales.ProductKey
+  toColumn: DimProduct.ProductKey
+  fromCardinality: many
+  toCardinality: one
+  crossFilteringBehavior: oneDirection
+relationship 403c8f0f-8462-4e78-94b8-b52a10bd66ca
+  fromColumn: FactSales.CustomerKey
+  toColumn: DimCustomer.CustomerKey
+  fromCardinality: many
+  toCardinality: one
+  crossFilteringBehavior: oneDirection
+relationship 0f324c01-678a-4e93-95a3-4fb401ebc31d
+  fromColumn: FactSales.GeographyKey
+  toColumn: DimGeography.GeographyKey
+  fromCardinality: many
+  toCardinality: one
+  crossFilteringBehavior: oneDirection
+relationship 07004ff8-aff5-4732-9897-fbc480f77878
+  fromColumn: FactSales.ShippingKey
+  toColumn: DimShipping.ShippingKey
+  fromCardinality: many
+  toCardinality: one
+  crossFilteringBehavior: oneDirection
