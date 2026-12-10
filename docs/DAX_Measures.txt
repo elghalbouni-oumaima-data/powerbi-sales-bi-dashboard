@@ -1,0 +1,215 @@
+21. Total Sales Amount
+Calculation: Sum of all sales amounts.
+DAX:
+Total Sales Amount =
+SUM('fact_sales'[Sales Amount])
+
+
+22. Total Cost of Goods Sold
+Calculation: Sum of the product costs for all sales lines.
+DAX:
+Total Cost of Goods Sold =
+SUM('fact_sales'[Total Product Cost])
+
+
+23. Total Gross Margin
+Calculation: Total sales amount minus total cost of goods sold.
+DAX:
+Total Gross Margin =
+[Total Sales Amount] - [Total Cost of Goods Sold]
+
+
+24. Gross Margin Rate
+Calculation: Total gross margin divided by total sales amount.
+DAX:
+Gross Margin Rate =
+DIVIDE([Total Gross Margin], [Total Sales Amount])
+
+
+25. Total Quantity Sold
+Calculation: Sum of quantities sold.
+DAX:
+Total Quantity Sold =
+SUM('fact_sales'[Order Quantity])
+
+
+26. Distinct Orders
+Calculation: Count each sales order once.
+DAX:
+Distinct Orders =
+CALCULATE(
+    DISTINCTCOUNT('dim_sales_order'[Sales Order]),
+    CROSSFILTER(
+        'dim_sales_order'[SalesOrderLineKey],
+        'fact_sales'[SalesOrderLineKey],
+        BOTH
+    )
+)
+
+
+27. Order Lines
+Calculation: Count distinct sales order lines.
+DAX:
+Order Lines =
+DISTINCTCOUNT('fact_sales'[SalesOrderLineKey])
+
+
+28. Distinct Products Sold
+Calculation: Count distinct products in the sales lines, excluding key -1.
+DAX:
+Distinct Products Sold =
+CALCULATE(
+    DISTINCTCOUNT('fact_sales'[ProductKey]),
+    'fact_sales'[ProductKey] <> -1
+)
+
+
+29. Active Customers
+Calculation: Count distinct customers with sales, excluding key -1.
+DAX:
+Active Customers =
+CALCULATE(
+    DISTINCTCOUNT('fact_sales'[CustomerKey]),
+    'fact_sales'[CustomerKey] <> -1
+)
+
+
+30. Active Resellers
+Calculation: Count distinct resellers with sales, excluding key -1.
+DAX:
+Active Resellers =
+CALCULATE(
+    DISTINCTCOUNT('fact_sales'[ResellerKey]),
+    'fact_sales'[ResellerKey] <> -1
+)
+
+
+31. Average Order Value
+Calculation: Total sales amount divided by the number of distinct orders.
+DAX:
+Average Order Value =
+DIVIDE([Total Sales Amount], [Distinct Orders])
+
+
+32. Weighted Average Selling Price
+Calculation: Total sales amount divided by total quantity sold.
+DAX:
+Weighted Average Selling Price =
+DIVIDE([Total Sales Amount], [Total Quantity Sold])
+
+
+33. Average Quantity per Order
+Calculation: Total quantity sold divided by the number of distinct orders.
+DAX:
+Average Quantity per Order =
+DIVIDE([Total Quantity Sold], [Distinct Orders])
+
+
+34. Average Gross Margin per Order
+Calculation: Total gross margin divided by the number of distinct orders.
+DAX:
+Average Gross Margin per Order =
+DIVIDE([Total Gross Margin], [Distinct Orders])
+
+
+35. Sales Amount Same Period Last Year
+Calculation: Sales amount for the equivalent period one year earlier.
+DAX:
+Sales Amount Same Period Last Year =
+CALCULATE(
+    [Total Sales Amount],
+    SAMEPERIODLASTYEAR('dim_date'[Full Date])
+)
+
+
+36. Annual Sales Growth Rate
+Calculation: Current sales amount minus previous-year sales amount, divided by previous-year sales amount.
+DAX:
+Annual Sales Growth Rate =
+DIVIDE(
+    [Total Sales Amount] - [Sales Amount Same Period Last Year],
+    [Sales Amount Same Period Last Year]
+)
+
+
+37. Annual Gross Margin Growth Rate
+Calculation: Current gross margin minus previous-year gross margin, divided by previous-year gross margin.
+DAX:
+Annual Gross Margin Growth Rate =
+VAR PreviousMargin =
+    CALCULATE(
+        [Total Gross Margin],
+        SAMEPERIODLASTYEAR('dim_date'[Full Date])
+    )
+RETURN
+    DIVIDE(
+        [Total Gross Margin] - PreviousMargin,
+        PreviousMargin
+    )
+
+
+38. Fiscal Year-to-Date Sales Amount
+Calculation: Sales amount accumulated from the start of the fiscal year through the selected date.
+DAX:
+Fiscal Year-to-Date Sales Amount =
+TOTALYTD(
+    [Total Sales Amount],
+    'dim_date'[Full Date],
+    "6/30"
+)
+
+
+39. Share of Total Sales Amount
+Calculation: Sales amount under the current selection divided by sales amount with all filters removed.
+DAX:
+Share of Total Sales Amount =
+DIVIDE(
+    [Total Sales Amount],
+    CALCULATE(
+        [Total Sales Amount],
+        REMOVEFILTERS()
+    )
+)
+
+
+40. Average Shipping Delay Days
+Calculation: Average number of days between the order date and ship date.
+DAX:
+Average Shipping Delay Days =
+AVERAGEX(
+    FILTER(
+        'fact_sales',
+        NOT ISBLANK('fact_sales'[ShipDateKey])
+            && 'fact_sales'[ShipDateKey] <> -1
+    ),
+    DATEDIFF(
+        LOOKUPVALUE(
+            'dim_date'[Full Date],
+            'dim_date'[Date Key],
+            'fact_sales'[OrderDateKey]
+        ),
+        LOOKUPVALUE(
+            'dim_date'[Full Date],
+            'dim_date'[Date Key],
+            'fact_sales'[ShipDateKey]
+        ),
+        DAY
+    )
+)
+
+
+41. Orders with Ship Date Rate
+Calculation: Orders with at least one shipped line divided by all distinct orders.
+DAX:
+Orders with Ship Date Rate =
+VAR OrdersWithShipDate =
+    CALCULATE(
+        [Distinct Orders],
+        FILTER(
+            'fact_sales',
+            NOT ISBLANK('fact_sales'[ShipDateKey])
+                && 'fact_sales'[ShipDateKey] <> -1
+        )
+    )
+RETURN
+    DIVIDE(OrdersWithShipDate, [Distinct Orders])
