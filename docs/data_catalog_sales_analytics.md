@@ -1,8 +1,6 @@
 # Data Catalog — Sales Analytics Power BI Project
 
-> **Source:** `rapport.pbix` (uploaded Power BI report).
->
-> **Scope note:** This catalog is based on the semantic-model table names visible in the PBIX model diagram, report definitions, and embedded DAX queries. The PBIX's internal model storage did not expose a complete, authoritative column-by-column schema in this inspection. Therefore, columns explicitly referenced in the report/DAX are listed as confirmed; other descriptions are functional descriptions inferred from table names and report usage. Validate exact column names and data types in Power BI Model view before using this as a technical schema contract.
+> **Source:** `rapport.pbix`.
 
 ## 1. Model overview
 
